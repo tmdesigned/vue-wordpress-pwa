@@ -9,8 +9,7 @@ slug: resume
  
 ### Senior Software Engineer
 
-**Sphinx Defense** · Full-time · Remote
-*Jul 2025 - Present*
+**Sphinx Defense** *Jul 2025 - Present*
  
 - Worked as senior software engineer on DoD satellite software, with direct contributions spanning frontend, backend, and infrastructure
 - Built and maintained frontend features using React, Next.js, and Vite, with deep integration of CesiumJS for interactive geospatial visualization of satellites, communication links, and planning overlays
@@ -21,9 +20,9 @@ slug: resume
 
 ### Research Engineer II
 
-**Georgia Tech Research Institute**, Atlanta
+**Georgia Tech Research Institute** *June 2024 - July 2025*
+
 Advanced Concepts Lab, Machine Intelligence and Spectrum Technologies Division
-*June 2024 - Present*
  
 - Principal investigator and co-project director for $1.5M project supporting a USAF networking effort
 - Lead software architect and developer for key component of $1M high performance data pipeline and analysis project for US DoD
@@ -35,7 +34,7 @@ Advanced Concepts Lab, Machine Intelligence and Spectrum Technologies Division
 
 ### Lead Software Engineer
 
-**Losant IoT, Inc**, Cincinnati
+**Losant IoT, Inc** 
 *April 2020 - May 2024*
  
 - Directly managed a team of 5 engineers with a focus on individual mentorship and clear practices
@@ -46,7 +45,7 @@ Advanced Concepts Lab, Machine Intelligence and Spectrum Technologies Division
 
 ### Software Engineer
 
-**Losant IoT, Inc**, Cincinnati
+**Losant IoT, Inc** 
 *May 2019 - April 2020*
  
 - Created single-page React applications using Redux, react-router, axios, and hooks.
@@ -56,7 +55,7 @@ Advanced Concepts Lab, Machine Intelligence and Spectrum Technologies Division
 
 ### Web Developer / Designer II
 
-**London Computer Systems**, Cincinnati
+**London Computer Systems** 
 *November 2017 - May 2019*
  
 - Wrote custom web applications for clients using Angular, Vue, Laravel and Symfony
@@ -72,7 +71,7 @@ Advanced Concepts Lab, Machine Intelligence and Spectrum Technologies Division
 
 ### Project and Web Coordinator
 
-**Diocese of Lexington**, Lexington
+**Diocese of Lexington** 
 *June 2012 - July 2016*
  
 - Developed multiple websites and extended content management systems with custom code
@@ -80,13 +79,13 @@ Advanced Concepts Lab, Machine Intelligence and Spectrum Technologies Division
 
 ### Project Coordinator
 
-**Saint John's University**, Collegeville
+**Saint John's University** 
 *April 2011 - May 2012*
  
 
 ### Post-Production Assistant
 
-**JEFFDtv**, Memphis
+**JEFFDtv** 
 *July 2007 - July 2009*
  
 ---
