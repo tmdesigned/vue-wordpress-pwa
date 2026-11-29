@@ -1,0 +1,2027 @@
+{
+  "posts": [
+    {
+      "slug": "moving-off-aws-to-avoid-infrastructure-headaches",
+      "title": "Moving off of AWS to avoid infrastructure headaches",
+      "date": "2026-11-28T00:00:00.000Z",
+      "excerpt": "With the big PHP vulnerability disclosed, I took my site offline and moved it off its old EC2 and headless WordPress setup. I rebuilt it as markdown in a git repo with Decap CMS and GitHub Pages, using an AI coding agent along the way, which pushed me to finally add issue tracking, code review, and a basic deployment pipeline.",
+      "featured_image": "/img/uploads/pexels-christian-hembert-1081250355-35298173.jpg",
+      "tags": [],
+      "file": "/content/posts/moving-off-of-aws-to-avoid-infrastructure-headaches.md"
+    },
+    {
+      "slug": "things-i-did-right-and-wrong-making-this-site-in-2019",
+      "title": "Things I did right (and wrong) making this site in 2019",
+      "date": "2025-06-14T00:00:00.000Z",
+      "excerpt": "I made this Vue.js view of a headless WordPress backend in 2019. 6 years later, what would I do differently? ## What I did right First, let me say a few things that I am still happy with: 1. The minimalistic style still works. If my brand i",
+      "featured_image": "/img/uploads/pab-tmdesigned.png",
+      "tags": [],
+      "file": "/content/posts/things-i-did-right-and-wrong-making-this-site-in-2019.md"
+    },
+    {
+      "slug": "modeling-flightgear-predicting-a-stalled-descent",
+      "title": "Modeling FlightGear: Predicting a Stalled Descent",
+      "date": "2025-05-16T00:00:00.000Z",
+      "excerpt": "As part of a my job interview last year with GTRI, I was required to create a tech talk presentation. I developed a short proof of concept project that combines flight simulation, data collection, and machine learning to predict a stalled d",
+      "featured_image": "/img/uploads/2025/05/image-3.png",
+      "tags": [],
+      "file": "/content/posts/modeling-flightgear-predicting-a-stalled-descent.md"
+    },
+    {
+      "slug": "fleet-wide-asset-tracker-status-with-google-maps-advanced-markers",
+      "title": "Fleet-Wide Asset Tracker Status with Google Map's Advanced Markers",
+      "date": "2023-08-18T00:00:00.000Z",
+      "excerpt": "Asset Tracking is a shining example of the power of IoT. We can see not only where our asset is, but also what’s happening to it ”” is it stuck in a distributor yard, sitting in a hot environment, or tipped on its side? We sometimes tal",
+      "featured_image": "/img/uploads/2023/08/s_6EE3D3298A9BE9CE8F6F75C9F00A784978530381EE7509B603F07C8E64904E5F_1688394885533_full-map.gif",
+      "tags": [],
+      "file": "/content/posts/fleet-wide-asset-tracker-status-with-google-maps-advanced-markers.md"
+    },
+    {
+      "slug": "openai-and-the-future-of-programming",
+      "title": "OpenAI and the future of programming",
+      "date": "2022-12-07T00:00:00.000Z",
+      "excerpt": "OpenAI's ChatGPT public access demo is remarkable. In some ways the Internet's collective experience harkens back to the first days of Siri, with people sharing the impressive responses and less-than-impressive gaffes of the virtual assista",
+      "featured_image": "/img/uploads/2022/12/Screenshot-2022-12-07-at-7.36.18-AM.png",
+      "tags": [],
+      "file": "/content/posts/openai-and-the-future-of-programming.md"
+    },
+    {
+      "slug": "critiquing-the-agile-principles",
+      "title": "Critiquing the Agile Principles",
+      "date": "2022-11-21T00:00:00.000Z",
+      "excerpt": "Agile software development is widely hailed as a philosophy of creating software that better responds to reality, better reflects human developers, and better meets changing business goals. The \"agile manifesto\" is short and simple: > We ar",
+      "featured_image": "/img/uploads/2022/11/papers.png",
+      "tags": [],
+      "file": "/content/posts/critiquing-the-agile-principles.md"
+    },
+    {
+      "slug": "implementing-a-kalman-filter-for-better-noise-filtering",
+      "title": "Part 2: Implementing a Kalman Filter for Better Noise Filtering",
+      "date": "2022-07-14T00:00:00.000Z",
+      "excerpt": "Yesterday I shared the first of a 2-part series tackling noisy sensor readings. It set up the case study--monitoring the water depth and change of a municipal stormwater system--and used basic software techniques to look past the variations",
+      "featured_image": "/img/uploads/2022/07/VelocityChartBlogPart2.png",
+      "tags": [],
+      "file": "/content/posts/implementing-a-kalman-filter-for-better-noise-filtering.md"
+    },
+    {
+      "slug": "sensor-noise-and-straight-forward-software-techniques-to-reducing-it",
+      "title": "Part 1: Sensor noise and straight-forward software techniques to reducing it",
+      "date": "2022-07-13T00:00:00.000Z",
+      "excerpt": "Imagine a municipal stormwater system, and you want to know the water depth. You add a floating depth sensor (not too different from a toilet tank..), but it's heavily affected by the churning water. You try an ultrasonic sensor that reflec",
+      "featured_image": "/img/uploads/2022/07/DepthChartBlogPart1.png",
+      "tags": [],
+      "file": "/content/posts/sensor-noise-and-straight-forward-software-techniques-to-reducing-it.md"
+    },
+    {
+      "slug": "a-search-with-landmarks-atl-simulator",
+      "title": "A* Search with Landmarks (ATL) Simulator",
+      "date": "2022-04-26T00:00:00.000Z",
+      "excerpt": "In 2004 Andrew Goldberg and Chris Harrelson published a research paper entitled, \"Computing the Shortest Path: A\\* Search Meets Graph Theory\" which you can access in full [online](https://www.microsoft.com/en-us/research/wp-content/uploads/",
+      "featured_image": "/img/uploads/2022/04/landmarks-header.png",
+      "tags": [],
+      "file": "/content/posts/a-search-with-landmarks-atl-simulator.md"
+    },
+    {
+      "slug": "you-cant-judge-software-engineering-skills-on-a-scale-of-1-10",
+      "title": "You can't judge software engineering skills on a scale of 1-10",
+      "date": "2021-02-11T00:00:00.000Z",
+      "excerpt": "Okay, you \"can\". But you shouldn't ask job applicants to rate themselves on a scale of 1-10 in various languages, skills, and toolsets. It's ambiguous, subjective, and unfair. There's a better scale anyways: the competency scale. In additio",
+      "featured_image": "/img/uploads/2021/02/pyramid.jpg",
+      "tags": [],
+      "file": "/content/posts/you-cant-judge-software-engineering-skills-on-a-scale-of-1-10.md"
+    },
+    {
+      "slug": "stackoverflow-answer-comparing-arrays-using-map-reactjs",
+      "title": "StackOverflow Answer: Comparing Arrays using .map (ReactJS)",
+      "date": "2021-01-26T00:00:00.000Z",
+      "excerpt": "## Original question: [Comparing Arrays using .map (ReactJS)](https://stackoverflow.com/questions/65899043/comparing-arrays-using-map-reactjs) * * * ## My answer: You are correct in where the problem lies: `course.courseUrl === courseList.C",
+      "featured_image": "/img/uploads/2020/11/sologo.png",
+      "tags": [],
+      "file": "/content/posts/stackoverflow-answer-comparing-arrays-using-map-reactjs.md"
+    },
+    {
+      "slug": "stackoverflow-answer-having-null-when-trying-to-display-single-object-using-react-hooks",
+      "title": "StackOverflow Answer: Having null when trying to display single object using React hooks",
+      "date": "2021-01-25T00:00:00.000Z",
+      "excerpt": "## Original question: [Having null when trying to display single object using React hooks](https://stackoverflow.com/questions/65877091/having-null-when-trying-to-display-single-object-using-react-hooks) * * * ## My answer: When axios gives",
+      "featured_image": "/img/uploads/2020/11/sologo.png",
+      "tags": [],
+      "file": "/content/posts/stackoverflow-answer-having-null-when-trying-to-display-single-object-using-react-hooks.md"
+    },
+    {
+      "slug": "stackoverflow-answer-how-can-i-fix-the-axios-get-request-and-the-react-hooks",
+      "title": "StackOverflow Answer: How can I fix the Axios get request and the React Hooks?",
+      "date": "2021-01-24T00:00:00.000Z",
+      "excerpt": "## Original question: [https://stackoverflow.com/questions/65870417/how-can-i-fix-the-axios-get-request-and-the-react-hooks/](https://stackoverflow.com/questions/65870417/how-can-i-fix-the-axios-get-request-and-the-react-hooks/) * * * ## My",
+      "featured_image": "/img/uploads/2020/11/sologo.png",
+      "tags": [],
+      "file": "/content/posts/stackoverflow-answer-how-can-i-fix-the-axios-get-request-and-the-react-hooks.md"
+    },
+    {
+      "slug": "stackoverflow-answer-react-library-testing-are-not-updating-my-screen-2",
+      "title": "StackOverflow Answer: react library testing are not updating my screen",
+      "date": "2021-01-23T00:00:00.000Z",
+      "excerpt": "## Original question: [React Material-UI - styling displayed rows label in TablePagination component](https://stackoverflow.com/questions/65795991/react-material-ui-styling-displayed-rows-label-in-tablepagination-component) * * * ## My answ",
+      "featured_image": "/img/uploads/2020/11/sologo.png",
+      "tags": [],
+      "file": "/content/posts/stackoverflow-answer-react-library-testing-are-not-updating-my-screen-2.md"
+    },
+    {
+      "slug": "software-engineering-its-how-you-work-not-just-what-you-do",
+      "title": "Software engineering: it's how you work, not just what you do",
+      "date": "2020-12-06T00:00:00.000Z",
+      "excerpt": "Anyone who has interviewed and hired enough software engineers can tell you that technical skill is only one piece of the puzzle. For instance, I love coding challenges. (In fact, I am currently participating in the [Advent of Code 2020](ht",
+      "featured_image": "/img/uploads/2020/12/pexels-photo-301703.jpeg",
+      "tags": [],
+      "file": "/content/posts/software-engineering-its-how-you-work-not-just-what-you-do.md"
+    },
+    {
+      "slug": "stackoverflow-answer-react-library-testing-are-not-updating-my-screen",
+      "title": "StackOverflow Answer: react library testing are not updating my screen",
+      "date": "2020-11-29T00:00:00.000Z",
+      "excerpt": "## Original question: [react library testing are not updating my screen](https://stackoverflow.com/questions/65042912/react-library-testing-are-not-updating-my-screen/) * * * ## My answer: The warning from React, \"Warning: An update to Poke",
+      "featured_image": "/img/uploads/2020/11/sologo.png",
+      "tags": [],
+      "file": "/content/posts/stackoverflow-answer-react-library-testing-are-not-updating-my-screen.md"
+    },
+    {
+      "slug": "stackoverflow-answer-i-am-having-an-issue-with-integrating-an-existing-react-component-i-found-into-my-app-attempted-import-error",
+      "title": "StackOverflow Answer: I am having an issue with integrating an existing react component I found, into my app. \"Attempted import error:\"",
+      "date": "2020-11-13T00:00:00.000Z",
+      "excerpt": "## Original question: [I am having an issue with integrating an existing react component I found, into my app. \"Attempted import error:\"](http://StackOverflow.com/q/64821262) * * * ## My answer: Looking at the source for that package, it do",
+      "featured_image": "/img/uploads/2020/11/sologo.png",
+      "tags": [],
+      "file": "/content/posts/stackoverflow-answer-i-am-having-an-issue-with-integrating-an-existing-react-component-i-found-into-my-app-attempted-import-error.md"
+    },
+    {
+      "slug": "debouncing-a-controlled-validated-input-in-react",
+      "title": "Debouncing a controlled, validated input in React",
+      "date": "2020-11-10T00:00:00.000Z",
+      "excerpt": "First, a review: A **controlled input** is when an input is controlled by the component logic (i.e. JavaScript) rather than the native DOM element. A **debounced action** is when we group multiple, subsequent calls and only perform the last",
+      "featured_image": "/img/uploads/2020/11/balls.jpeg",
+      "tags": [
+        "JavaScript",
+        "React.js"
+      ],
+      "file": "/content/posts/debouncing-a-controlled-validated-input-in-react.md"
+    },
+    {
+      "slug": "stackoverflow-answer-how-to-get-youtube-transcript-url-with-chrome-dev-tools",
+      "title": "StackOverflow Answer: How to get youtube transcript url with chrome dev tools?",
+      "date": "2020-10-30T00:00:00.000Z",
+      "excerpt": "## Original question: [How to get youtube transcript url with chrome dev tools?](http://StackOverflow.com/q/64606533) * * * ## My answer: Yes, it is possible. 1. Open a video in youtube (on pause, CC off) 2. Open the network tab 3. Filter t",
+      "featured_image": "/img/uploads/2020/11/sologo.png",
+      "tags": [],
+      "file": "/content/posts/stackoverflow-answer-how-to-get-youtube-transcript-url-with-chrome-dev-tools.md"
+    },
+    {
+      "slug": "stackoverflow-answer-validate-button-in-frontend-booking-of-easyappointment",
+      "title": "StackOverflow Answer: Validate Button in Frontend Booking of Easy!Appointment",
+      "date": "2020-10-29T00:00:00.000Z",
+      "excerpt": "## Original question: [Validate Button in Frontend Booking of Easy!Appointment](http://StackOverflow.com/q/64588247) * * * ## My answer: Your function is not returning anything which means it is never \"truthy\". You have an asynchronous acti",
+      "featured_image": "/img/uploads/2020/11/sologo.png",
+      "tags": [],
+      "file": "/content/posts/stackoverflow-answer-validate-button-in-frontend-booking-of-easyappointment.md"
+    },
+    {
+      "slug": "stackoverflow-answer-javascript-sort-value-by-arrow-function",
+      "title": "StackOverflow Answer: JavaScript sort value by arrow function",
+      "date": "2020-10-28T00:00:00.000Z",
+      "excerpt": "## Original question: [JavaScript sort value by arrow function](http://StackOverflow.com/q/64578465) * * * ## My answer: A negative return value means put \"a\" first. A positive return value means put \"b\" first. A zero return value means the",
+      "featured_image": "/img/uploads/2020/11/sologo.png",
+      "tags": [],
+      "file": "/content/posts/stackoverflow-answer-javascript-sort-value-by-arrow-function.md"
+    },
+    {
+      "slug": "stackoverflow-answer-javascript-local-variable-reference-before-assign",
+      "title": "StackOverflow Answer: javascript-local variable reference before assign",
+      "date": "2020-10-28T00:00:00.000Z",
+      "excerpt": "## Original question: [javascript-local variable reference before assign](http://StackOverflow.com/q/64570364) * * * ## My answer: When JavaScript compiles right before your code run, it basically makes 2 passes over your code. First it goe",
+      "featured_image": "/img/uploads/2020/11/sologo.png",
+      "tags": [],
+      "file": "/content/posts/stackoverflow-answer-javascript-local-variable-reference-before-assign.md"
+    },
+    {
+      "slug": "stackoverflow-answer-react-redux-object-automatically-sorts-array",
+      "title": "StackOverflow Answer: React Redux object automatically sorts array",
+      "date": "2020-10-27T00:00:00.000Z",
+      "excerpt": "## Original question: [React Redux object automatically sorts array](http://StackOverflow.com/q/64552687) * * * ## My answer: The iteration order of objects is **usually** by the insertion order. However, for number-like keys, it is numeric",
+      "featured_image": "/img/uploads/2020/11/sologo.png",
+      "tags": [],
+      "file": "/content/posts/stackoverflow-answer-react-redux-object-automatically-sorts-array.md"
+    },
+    {
+      "slug": "stackoverflow-answer-what-are-the-benefits-of-including-viewport-in-html-pages",
+      "title": "StackOverflow Answer: What are the benefits of including viewport in HTML pages?",
+      "date": "2020-09-29T00:00:00.000Z",
+      "excerpt": "## Original question: [What are the benefits of including viewport in HTML pages?](http://StackOverflow.com/q/64109497) * * * ## My answer: Essentially, web sites have become more complex as more and more different types of devices access i",
+      "featured_image": "/img/uploads/2020/11/sologo.png",
+      "tags": [],
+      "file": "/content/posts/stackoverflow-answer-what-are-the-benefits-of-including-viewport-in-html-pages.md"
+    },
+    {
+      "slug": "stackoverflow-answer-failed-to-fetch-using-a-form",
+      "title": "StackOverflow Answer: Failed to fetch using a form",
+      "date": "2020-09-24T00:00:00.000Z",
+      "excerpt": "## Original question: [Failed to fetch using a form](http://StackOverflow.com/q/63998087) * * * ## My answer: Vishal is correct. This is throwing an error because you are navigating away from the page when they submit. Change your event lis",
+      "featured_image": "/img/uploads/2020/11/sologo.png",
+      "tags": [],
+      "file": "/content/posts/stackoverflow-answer-failed-to-fetch-using-a-form.md"
+    },
+    {
+      "slug": "stackoverflow-answer-i-need-clarity-on-javascript-prototyping-and-syntatical-sugar-class-implementation-from-the-following-lines-of-code",
+      "title": "StackOverflow Answer: I need clarity on Javascript prototyping and syntatical (sugar) class implementation from the following lines of code",
+      "date": "2020-09-21T00:00:00.000Z",
+      "excerpt": "## Original question: [I need clarity on Javascript prototyping and syntatical (sugar) class implementation from the following lines of code](http://StackOverflow.com/q/63990882) * * * ## My answer: The way it is written, I do not believe s",
+      "featured_image": "/img/uploads/2020/11/sologo.png",
+      "tags": [],
+      "file": "/content/posts/stackoverflow-answer-i-need-clarity-on-javascript-prototyping-and-syntatical-sugar-class-implementation-from-the-following-lines-of-code.md"
+    },
+    {
+      "slug": "stackoverflow-answer-showing-color-from-ternary-operator",
+      "title": "StackOverflow Answer: Showing color from ternary operator",
+      "date": "2020-08-05T00:00:00.000Z",
+      "excerpt": "## Original question: [Showing color from ternary operator](http://StackOverflow.com/q/63256948) * * * ## My answer: Your code is doing exactly what you are telling it: outputting a string that says \"background-color: ... \". How would the b",
+      "featured_image": "/img/uploads/2020/11/sologo.png",
+      "tags": [],
+      "file": "/content/posts/stackoverflow-answer-showing-color-from-ternary-operator.md"
+    },
+    {
+      "slug": "stackoverflow-answer-how-to-add-an-element-in-a-dictionary-in-js",
+      "title": "StackOverflow Answer: How to add an element in a dictionary in JS?",
+      "date": "2020-08-02T00:00:00.000Z",
+      "excerpt": "## Original question: [How to add an element in a dictionary in JS?](http://StackOverflow.com/q/63214590) * * * ## My answer: ``` \"use strict\"; const views = {View1:\"Original entry\"}; const btn = document.getElementById(\"myBtn\") btn.addEven",
+      "featured_image": "/img/uploads/2020/11/sologo.png",
+      "tags": [],
+      "file": "/content/posts/stackoverflow-answer-how-to-add-an-element-in-a-dictionary-in-js.md"
+    },
+    {
+      "slug": "stackoverflow-answer-why-is-it-showing-undefined-if-handlechange-itself-has-values",
+      "title": "StackOverflow Answer: Why is it showing undefined, if handleChange itself has values",
+      "date": "2020-07-25T00:00:00.000Z",
+      "excerpt": "## Original question: [Why is it showing undefined, if handleChange itself has values](http://StackOverflow.com/q/63086294) * * * ## My answer: Anytime you have a button of type \"submit\" in a form (or one that does not specifically say that",
+      "featured_image": "/img/uploads/2020/11/sologo.png",
+      "tags": [],
+      "file": "/content/posts/stackoverflow-answer-why-is-it-showing-undefined-if-handlechange-itself-has-values.md"
+    },
+    {
+      "slug": "stackoverflow-answer-elements-blocking-div-im-trying-to-hover-on",
+      "title": "StackOverflow Answer: Elements blocking div I'm trying to hover on?",
+      "date": "2020-07-25T00:00:00.000Z",
+      "excerpt": "## Original question: [Elements blocking div I'm trying to hover on?](http://StackOverflow.com/q/63083526) * * * ## My answer: The `mouseover` event goes to one, and only one, event handler at a time. It gives priority starting with the inn",
+      "featured_image": "/img/uploads/2020/11/sologo.png",
+      "tags": [],
+      "file": "/content/posts/stackoverflow-answer-elements-blocking-div-im-trying-to-hover-on.md"
+    },
+    {
+      "slug": "stackoverflow-answer-is-there-a-way-to-return-items-from-an-array-after-a-certain-time-using-date-fns-or-javascript",
+      "title": "StackOverflow Answer: Is there a way to return items from an array after a certain time using date-fns or JavaScript",
+      "date": "2020-07-23T00:00:00.000Z",
+      "excerpt": "## Original question: [Is there a way to return items from an array after a certain time using date-fns or JavaScript](http://StackOverflow.com/q/63052744) * * * ## My answer: You can extract the 'hours' component of the date with the same ",
+      "featured_image": "/img/uploads/2020/11/sologo.png",
+      "tags": [],
+      "file": "/content/posts/stackoverflow-answer-is-there-a-way-to-return-items-from-an-array-after-a-certain-time-using-date-fns-or-javascript.md"
+    },
+    {
+      "slug": "stackoverflow-answer-how-can-i-await-an-event-listener-inside-a-function",
+      "title": "StackOverflow Answer: How can I await an event listener inside a function?",
+      "date": "2020-07-23T00:00:00.000Z",
+      "excerpt": "## Original question: [How can I await an event listener inside a function?](http://StackOverflow.com/q/63044839) * * * ## My answer: You may be able to get this to work, but probably shouldn't. Having one large function that does stuff, wa",
+      "featured_image": "/img/uploads/2020/11/sologo.png",
+      "tags": [],
+      "file": "/content/posts/stackoverflow-answer-how-can-i-await-an-event-listener-inside-a-function.md"
+    },
+    {
+      "slug": "stackoverflow-answer-float-question-trying-to-take-away-the-float-but-it-isnt-working",
+      "title": "StackOverflow Answer: Float question. Trying to take away the float, but it isn't working",
+      "date": "2020-07-20T00:00:00.000Z",
+      "excerpt": "## Original question: [Float question. Trying to take away the float, but it isn't working](http://StackOverflow.com/q/62986831) * * * ## My answer: Inline styles always take precedence over selector based styles. You can override this with",
+      "featured_image": "/img/uploads/2020/11/sologo.png",
+      "tags": [],
+      "file": "/content/posts/stackoverflow-answer-float-question-trying-to-take-away-the-float-but-it-isnt-working.md"
+    },
+    {
+      "slug": "leadership-commitments",
+      "title": "Leadership Commitments",
+      "date": "2020-06-09T00:00:00.000Z",
+      "excerpt": "I have people reporting to me in my new role. I recognize this affects not only my own work and career, but theirs as well. So as I've been spending time thinking about leadership, I've decided my image of it is best phrased as commitments.",
+      "featured_image": "/img/uploads/2020/06/pexels-photo-261621.jpeg",
+      "tags": [],
+      "file": "/content/posts/leadership-commitments.md"
+    },
+    {
+      "slug": "stackoverflow-answer-react-props-doesnt-pass-info-to-the-confirmation-page",
+      "title": "StackOverflow Answer: React Props doesnt pass info to the confirmation page",
+      "date": "2020-04-28T00:00:00.000Z",
+      "excerpt": "## Original question: [React Props doesnt pass info to the confirmation page](http://StackOverflow.com/q/61478261) * * * ## My answer: Your `AdditionalInfo` component ties each of its inputs to the `handleChange` props, which was passed to ",
+      "featured_image": "/img/uploads/2020/11/sologo.png",
+      "tags": [],
+      "file": "/content/posts/stackoverflow-answer-react-props-doesnt-pass-info-to-the-confirmation-page.md"
+    },
+    {
+      "slug": "stackoverflow-answer-how-can-i-prevent-chrome-from-loading-a-cached-webpage-when-offline",
+      "title": "StackOverflow Answer: How can I prevent Chrome from loading a cached webpage when offline?",
+      "date": "2020-04-25T00:00:00.000Z",
+      "excerpt": "## Original question: [How can I prevent Chrome from loading a cached webpage when offline?](http://StackOverflow.com/q/61325883) * * * ## My answer: A very inelegant workaround is to use a CSS animation that makes an \"offline\" element appe",
+      "featured_image": "/img/uploads/2020/11/sologo.png",
+      "tags": [],
+      "file": "/content/posts/stackoverflow-answer-how-can-i-prevent-chrome-from-loading-a-cached-webpage-when-offline.md"
+    },
+    {
+      "slug": "stackoverflow-answer-why-can-you-only-use-expressions-in-jsx-not-statements",
+      "title": "StackOverflow Answer: Why can you only use expressions in JSX, not statements?",
+      "date": "2020-04-02T00:00:00.000Z",
+      "excerpt": "## Original question: [Why can you only use expressions in JSX, not statements?](http://StackOverflow.com/q/60988649) * * * ## My answer: Let's start conceptually. What are the definitions of statement vs expression? **A statement does some",
+      "featured_image": "/img/uploads/2020/11/sologo.png",
+      "tags": [],
+      "file": "/content/posts/stackoverflow-answer-why-can-you-only-use-expressions-in-jsx-not-statements.md"
+    },
+    {
+      "slug": "stackoverflow-answer-bootstrap-form-control-select-populated-with-date-string-options-in-format-month-yyyy",
+      "title": "StackOverflow Answer: Bootstrap Form.Control select populated with date string options in format 'MONTH YYYY'",
+      "date": "2020-03-20T00:00:00.000Z",
+      "excerpt": "## Original question: [Bootstrap Form.Control select populated with date string options in format 'MONTH YYYY'](http://StackOverflow.com/q/60772487) * * * ## My answer: You'll need to also establish the current year and the current month, t",
+      "featured_image": "/img/uploads/2020/11/sologo.png",
+      "tags": [],
+      "file": "/content/posts/stackoverflow-answer-bootstrap-form-control-select-populated-with-date-string-options-in-format-month-yyyy.md"
+    },
+    {
+      "slug": "stackoverflow-answer-what-is-the-best-way-to-make-a-prompt-into-an-integer-in-js",
+      "title": "StackOverflow Answer: What is the best way to make a prompt into an integer in JS?",
+      "date": "2020-03-17T00:00:00.000Z",
+      "excerpt": "## Original question: [What is the best way to make a prompt into an integer in JS?](http://StackOverflow.com/q/60713479) * * * ## My answer: For a prompt, yes, that is pretty much what you want to do. Prompt returns a string, so you need t",
+      "featured_image": "/img/uploads/2020/11/sologo.png",
+      "tags": [],
+      "file": "/content/posts/stackoverflow-answer-what-is-the-best-way-to-make-a-prompt-into-an-integer-in-js.md"
+    },
+    {
+      "slug": "stackoverflow-answer-csv-standard-multiple-tables",
+      "title": "StackOverflow Answer: CSV Standard - Multiple Tables",
+      "date": "2020-03-13T00:00:00.000Z",
+      "excerpt": "## Original question: [CSV Standard - Multiple Tables](http://StackOverflow.com/q/60662784) * * * ## My answer: You are correct. There is no universal accepted standard. The definition is written to suggest that each file contains one table",
+      "featured_image": "/img/uploads/2020/11/sologo.png",
+      "tags": [],
+      "file": "/content/posts/stackoverflow-answer-csv-standard-multiple-tables.md"
+    },
+    {
+      "slug": "stackoverflow-answer-cant-catch-error-thrown-in-promise-using-promises-catch",
+      "title": "StackOverflow Answer: Can't catch error thrown in promise using promises 'catch'",
+      "date": "2020-03-12T00:00:00.000Z",
+      "excerpt": "## Original question: [Can't catch error thrown in promise using promises 'catch'](http://StackOverflow.com/q/60644708) * * * ## My answer: Your comment on my comment suggested the case was different from the other answer. I can't really fi",
+      "featured_image": "/img/uploads/2020/11/sologo.png",
+      "tags": [],
+      "file": "/content/posts/stackoverflow-answer-cant-catch-error-thrown-in-promise-using-promises-catch.md"
+    },
+    {
+      "slug": "stackoverflow-answer-react-component-rerenders-when-sending-function-as-props-to-it",
+      "title": "StackOverflow Answer: React component rerenders when sending function as props to it",
+      "date": "2020-03-05T00:00:00.000Z",
+      "excerpt": "## Original question: [React component rerenders when sending function as props to it](http://StackOverflow.com/q/60548844) * * * ## My answer: When you send a function like you are, you are creating an anonymous function that is re-created",
+      "featured_image": "/img/uploads/2020/11/sologo.png",
+      "tags": [],
+      "file": "/content/posts/stackoverflow-answer-react-component-rerenders-when-sending-function-as-props-to-it.md"
+    },
+    {
+      "slug": "stackoverflow-answer-jquery-find-with-depth-limit-two-seperate-lists-within-eachother",
+      "title": "StackOverflow Answer: JQuery find() with depth limit two seperate lists within eachother",
+      "date": "2020-03-05T00:00:00.000Z",
+      "excerpt": "## Original question: [JQuery find() with depth limit two seperate lists within eachother](http://StackOverflow.com/q/60535927) * * * ## My answer: You can add a `.not()` function in jQuery, which modifies the original result set it retriev",
+      "featured_image": "/img/uploads/2020/11/sologo.png",
+      "tags": [],
+      "file": "/content/posts/stackoverflow-answer-jquery-find-with-depth-limit-two-seperate-lists-within-eachother.md"
+    },
+    {
+      "slug": "stackoverflow-answer-how-to-add-an-image-to-my-src-when-selected",
+      "title": "StackOverflow Answer: How to add an image to my src when selected",
+      "date": "2020-03-05T00:00:00.000Z",
+      "excerpt": "## Original question: [How to add an image to my src when selected](http://StackOverflow.com/q/60535392) * * * ## My answer: I believe what you're saying is the image URL from when the user chooses a file (generated by `URL.createObjectURL(",
+      "featured_image": "/img/uploads/2020/11/sologo.png",
+      "tags": [],
+      "file": "/content/posts/stackoverflow-answer-how-to-add-an-image-to-my-src-when-selected.md"
+    },
+    {
+      "slug": "stackoverflow-answer-how-to-make-js-pick-a-different-value-if-it-has-been-picked-already",
+      "title": "StackOverflow Answer: How to make JS pick a different value if it has been picked already?",
+      "date": "2020-03-03T00:00:00.000Z",
+      "excerpt": "## Original question: [How to make JS pick a different value if it has been picked already?](http://StackOverflow.com/q/60506963) * * * ## My answer: Yes, it makes sense that if it just choosing a random item from a list, multiple times, th",
+      "featured_image": "/img/uploads/2020/11/sologo.png",
+      "tags": [],
+      "file": "/content/posts/stackoverflow-answer-how-to-make-js-pick-a-different-value-if-it-has-been-picked-already.md"
+    },
+    {
+      "slug": "stackoverflow-answer-not-able-to-loop-through-returned-data-from-api",
+      "title": "StackOverflow Answer: Not able to loop through returned data from api",
+      "date": "2020-03-01T00:00:00.000Z",
+      "excerpt": "## Original question: [Not able to loop through returned data from api](http://StackOverflow.com/q/60478424) * * * ## My answer: Your `coordResults` array starts empty, then after you receive the result back from the fetch, it has several r",
+      "featured_image": "/img/uploads/2020/11/sologo.png",
+      "tags": [],
+      "file": "/content/posts/stackoverflow-answer-not-able-to-loop-through-returned-data-from-api.md"
+    },
+    {
+      "slug": "stackoverflow-answer-enable-disable-an-html-element-with-dynamically-generated-names-tags",
+      "title": "StackOverflow Answer: Enable/Disable an HTML Element With Dynamically Generated Names/Tags",
+      "date": "2020-02-28T00:00:00.000Z",
+      "excerpt": "## Original question: [Enable/Disable an HTML Element With Dynamically Generated Names/Tags](http://StackOverflow.com/q/60453945) * * * ## My answer: jQuery actually makes this really easy by binding `this` to whichever element triggered an",
+      "featured_image": "/img/uploads/2020/11/sologo.png",
+      "tags": [],
+      "file": "/content/posts/stackoverflow-answer-enable-disable-an-html-element-with-dynamically-generated-names-tags.md"
+    },
+    {
+      "slug": "stackoverflow-answer-wp-undefined-wp_content_dir",
+      "title": "StackOverflow Answer: WP undefined WP_CONTENT_DIR",
+      "date": "2020-02-21T00:00:00.000Z",
+      "excerpt": "## Original question: [WP undefined WP\\_CONTENT\\_DIR](http://StackOverflow.com/q/60328601) * * * ## My answer: `WP_CONTENT_DIR` is a constant that WordPress sets up for you during its initialization sequence. If you are directly accessing a",
+      "featured_image": "/img/uploads/2020/11/sologo.png",
+      "tags": [],
+      "file": "/content/posts/stackoverflow-answer-wp-undefined-wp_content_dir.md"
+    },
+    {
+      "slug": "stackoverflow-answer-javascript-audio-loop-for-3-times",
+      "title": "StackOverflow Answer: Javascript audio loop for 3 times",
+      "date": "2020-02-21T00:00:00.000Z",
+      "excerpt": "## Original question: [Javascript audio loop for 3 times](http://StackOverflow.com/q/60340744) * * * ## My answer: The use of `setTimeout` doesn't need to be wrapped in a promise, you just need to make it so that the next play call is trigg",
+      "featured_image": "/img/uploads/2020/11/sologo.png",
+      "tags": [],
+      "file": "/content/posts/stackoverflow-answer-javascript-audio-loop-for-3-times.md"
+    },
+    {
+      "slug": "stackoverflow-answer-how-to-re-submit-a-jquery-ajax-event-from-global-catchers",
+      "title": "StackOverflow Answer: How to re-submit a jquery ajax event from global catchers?",
+      "date": "2020-02-21T00:00:00.000Z",
+      "excerpt": "## Original question: [How to re-submit a jquery ajax event from global catchers?](http://StackOverflow.com/q/60308680) * * * ## My answer: Instead of tying into the `ajaxError` function, how do you feel about just handling the error right ",
+      "featured_image": "/img/uploads/2020/11/sologo.png",
+      "tags": [],
+      "file": "/content/posts/stackoverflow-answer-how-to-re-submit-a-jquery-ajax-event-from-global-catchers.md"
+    },
+    {
+      "slug": "stackoverflow-answer-how-to-efficiently-design-components-configure-store-when-using-react-redux",
+      "title": "StackOverflow Answer: How to efficiently design components / configure store when using react-redux",
+      "date": "2020-02-21T00:00:00.000Z",
+      "excerpt": "## Original question: [How to efficiently design components / configure store when using react-redux](http://StackOverflow.com/q/60224525) * * * ## My answer: I was interested in your question, and checked back a few times hoping someone wo",
+      "featured_image": "/img/uploads/2020/11/sologo.png",
+      "tags": [],
+      "file": "/content/posts/stackoverflow-answer-how-to-efficiently-design-components-configure-store-when-using-react-redux.md"
+    },
+    {
+      "slug": "stackoverflow-answer-elements-not-processing-event-when-material-ui-popup-is-displayed",
+      "title": "StackOverflow Answer: Elements not processing event when Material-ui Popup is displayed",
+      "date": "2020-02-21T00:00:00.000Z",
+      "excerpt": "## Original question: [Elements not processing event when Material-ui Popup is displayed](http://StackOverflow.com/q/60338167) * * * ## My answer: The `Popover` component overlays the whole screen (`position:fixed; left:0; top:0; right:0; b",
+      "featured_image": "/img/uploads/2020/11/sologo.png",
+      "tags": [],
+      "file": "/content/posts/stackoverflow-answer-elements-not-processing-event-when-material-ui-popup-is-displayed.md"
+    },
+    {
+      "slug": "stackoverflow-answer-how-to-return-jsx-from-a-method-in-react",
+      "title": "StackOverflow Answer: How to return JSX from a method in React?",
+      "date": "2020-02-19T00:00:00.000Z",
+      "excerpt": "## Original question: [How to return JSX from a method in React?](http://StackOverflow.com/q/60290836) * * * ## My answer: In JavaScript, when you write: `return {greeting}` ...what you are saying is \"return an object, with a property named",
+      "featured_image": "/img/uploads/2020/11/sologo.png",
+      "tags": [],
+      "file": "/content/posts/stackoverflow-answer-how-to-return-jsx-from-a-method-in-react.md"
+    },
+    {
+      "slug": "stackoverflow-answer-how-do-i-filter-through-an-array-list-and-return-results-that-match-the-filter-parameter",
+      "title": "StackOverflow Answer: How do I filter through an array list and return results that match the filter parameter?",
+      "date": "2020-02-19T00:00:00.000Z",
+      "excerpt": "## Original question: [How do I filter through an array list and return results that match the filter parameter?](http://StackOverflow.com/q/60290322) * * * ## My answer: It's not _entirely_ clear what you're asking, but it seems to be that",
+      "featured_image": "/img/uploads/2020/11/sologo.png",
+      "tags": [],
+      "file": "/content/posts/stackoverflow-answer-how-do-i-filter-through-an-array-list-and-return-results-that-match-the-filter-parameter.md"
+    },
+    {
+      "slug": "stackoverflow-answer-strange-result-when-speed-testing-math-in-firefox",
+      "title": "StackOverflow Answer: Strange result when speed testing Math() in Firefox",
+      "date": "2020-02-17T00:00:00.000Z",
+      "excerpt": "## Original question: [Strange result when speed testing Math() in Firefox](http://StackOverflow.com/q/60262050) * * * ## My answer: It's actually the order you are running the tests, I believe. First of all, the results aren't that dramati",
+      "featured_image": "/img/uploads/2020/11/sologo.png",
+      "tags": [],
+      "file": "/content/posts/stackoverflow-answer-strange-result-when-speed-testing-math-in-firefox.md"
+    },
+    {
+      "slug": "stackoverflow-answer-javascript-function-calls-are-not-working-inside-table-dropdown-when-reactdomserver-and-innerhtml-are-used",
+      "title": "StackOverflow Answer: JavaScript function calls are not working inside table dropdown when ReactDOMServer and innerHTML are used",
+      "date": "2020-02-16T00:00:00.000Z",
+      "excerpt": "## Original question: [JavaScript function calls are not working inside table dropdown when ReactDOMServer and innerHTML are used](http://StackOverflow.com/q/60246367) * * * ## My answer: You are using `ReactDOMServer.renderToString` on tha",
+      "featured_image": "/img/uploads/2020/11/sologo.png",
+      "tags": [],
+      "file": "/content/posts/stackoverflow-answer-javascript-function-calls-are-not-working-inside-table-dropdown-when-reactdomserver-and-innerhtml-are-used.md"
+    },
+    {
+      "slug": "stackoverflow-answer-use-value-of-an-input-in-a-function",
+      "title": "StackOverflow Answer: Use value of an Input in a function",
+      "date": "2020-02-14T00:00:00.000Z",
+      "excerpt": "## Original question: [Use value of an Input in a function](http://StackOverflow.com/q/60225243) * * * ## My answer: Two things: `getElementsByName` is plural -- note the 's' in 'Elements'. So it doesn't just return one element, it returns ",
+      "featured_image": "/img/uploads/2020/11/sologo.png",
+      "tags": [],
+      "file": "/content/posts/stackoverflow-answer-use-value-of-an-input-in-a-function.md"
+    },
+    {
+      "slug": "stackoverflow-answer-react-component-not-resetting-state-when-using-object-assign",
+      "title": "StackOverflow Answer: React component not resetting state when using Object.assign()?",
+      "date": "2020-02-14T00:00:00.000Z",
+      "excerpt": "## Original question: [React component not resetting state when using Object.assign()?](http://StackOverflow.com/q/60218115) * * * ## My answer: Object.assign copies from the source (second argument) to the target (first argument). What is ",
+      "featured_image": "/img/uploads/2020/11/sologo.png",
+      "tags": [],
+      "file": "/content/posts/stackoverflow-answer-react-component-not-resetting-state-when-using-object-assign.md"
+    },
+    {
+      "slug": "stackoverflow-answer-javascript-do-not-allow-dot-as-first-when-highlighted-and-inserted",
+      "title": "StackOverflow Answer: JavaScript do not allow dot as first when highlighted and inserted",
+      "date": "2020-02-14T00:00:00.000Z",
+      "excerpt": "## Original question: [JavaScript do not allow dot as first when highlighted and inserted](http://StackOverflow.com/q/60230175) * * * ## My answer: The reason that your `value.length==0` check isn't applying is because your previous value (",
+      "featured_image": "/img/uploads/2020/11/sologo.png",
+      "tags": [],
+      "file": "/content/posts/stackoverflow-answer-javascript-do-not-allow-dot-as-first-when-highlighted-and-inserted.md"
+    },
+    {
+      "slug": "stackoverflow-answer-restructure-an-array-that-has-same-object-property-values",
+      "title": "StackOverflow Answer: Restructure an array that has same object property values",
+      "date": "2020-02-13T00:00:00.000Z",
+      "excerpt": "## Original question: [Restructure an array that has same object property values](http://StackOverflow.com/q/60208230) * * * ## My answer: ``` const array = [{label: \"Color\", content: \"red\"},{label: \"Color\", content: \"blue\"},{label: \"Brand\"",
+      "featured_image": "/img/uploads/2020/11/sologo.png",
+      "tags": [],
+      "file": "/content/posts/stackoverflow-answer-restructure-an-array-that-has-same-object-property-values.md"
+    },
+    {
+      "slug": "stackoverflow-answer-redux-only-works-after-forced-refresh-with-context-provider",
+      "title": "StackOverflow Answer: Redux only works after forced refresh (with context/provider)",
+      "date": "2020-02-13T00:00:00.000Z",
+      "excerpt": "## Original question: [Redux only works after forced refresh (with context/provider)](http://StackOverflow.com/q/60195254) * * * ## My answer: With redux, you can use `mapStateToProps` to bring the value of a redux reducer into your compone",
+      "featured_image": "/img/uploads/2020/11/sologo.png",
+      "tags": [],
+      "file": "/content/posts/stackoverflow-answer-redux-only-works-after-forced-refresh-with-context-provider.md"
+    },
+    {
+      "slug": "stackoverflow-answer-react-render-tag",
+      "title": "StackOverflow Answer: React render <img> tag",
+      "date": "2020-02-13T00:00:00.000Z",
+      "excerpt": "## Original question: [React render tag](http://StackOverflow.com/q/60197402) * * * ## My answer: ``` ReactDOM.render( Icon , document.getElementById(\"icon_tip_div\")); ``` You don't put content in an `img`, even just with normal HTML.",
+      "featured_image": "/img/uploads/2020/11/sologo.png",
+      "tags": [],
+      "file": "/content/posts/stackoverflow-answer-react-render-tag.md"
+    },
+    {
+      "slug": "stackoverflow-answer-accessing-json-array-data-in-react-js-next-js-combo",
+      "title": "StackOverflow Answer: Accessing JSON Array Data in React.js/Next.js Combo",
+      "date": "2020-02-13T00:00:00.000Z",
+      "excerpt": "## Original question: [Accessing JSON Array Data in React.js/Next.js Combo](http://StackOverflow.com/q/60208873) * * * ## My answer: ``` class Posts extends React.Component { state = { posts: [] } componentDidMount() { this.savePosts(); } c",
+      "featured_image": "/img/uploads/2020/11/sologo.png",
+      "tags": [],
+      "file": "/content/posts/stackoverflow-answer-accessing-json-array-data-in-react-js-next-js-combo.md"
+    },
+    {
+      "slug": "stackoverflow-answer-react-on-click-event-order-array-of-data-passing-in-the-component",
+      "title": "StackOverflow Answer: React on click event order array of data passing in the component",
+      "date": "2020-02-12T00:00:00.000Z",
+      "excerpt": "## Original question: [React on click event order array of data passing in the component](http://StackOverflow.com/q/60177206) * * * ## My answer: It looks from your question that you want to let a child component (FooComponent) know that t",
+      "featured_image": "/img/uploads/2020/11/sologo.png",
+      "tags": [],
+      "file": "/content/posts/stackoverflow-answer-react-on-click-event-order-array-of-data-passing-in-the-component.md"
+    },
+    {
+      "slug": "stackoverflow-answer-decide-order-of-css-transitions",
+      "title": "StackOverflow Answer: Decide order of CSS Transitions",
+      "date": "2020-02-12T00:00:00.000Z",
+      "excerpt": "## Original question: [Decide order of CSS Transitions](http://StackOverflow.com/q/60176713) * * * ## My answer: It sounds like what you want is for the arrow to disappear, but not to rotate back to its starting orientation as it disappears",
+      "featured_image": "/img/uploads/2020/11/sologo.png",
+      "tags": [],
+      "file": "/content/posts/stackoverflow-answer-decide-order-of-css-transitions.md"
+    },
+    {
+      "slug": "stackoverflow-answer-reactjs-and-angularjs-taking-too-much-time-as-compared-with-default-wordpress",
+      "title": "StackOverflow Answer: ReactJs and AngularJs taking too much time as compared with default wordpress",
+      "date": "2020-02-11T00:00:00.000Z",
+      "excerpt": "## Original question: [ReactJs and AngularJs taking too much time as compared with default wordpress](http://StackOverflow.com/q/60166903) * * * ## My answer: A lightweight React or Angular application is likely not taking 40 seconds or 1.5",
+      "featured_image": "/img/uploads/2020/11/sologo.png",
+      "tags": [],
+      "file": "/content/posts/stackoverflow-answer-reactjs-and-angularjs-taking-too-much-time-as-compared-with-default-wordpress.md"
+    },
+    {
+      "slug": "stackoverflow-answer-how-to-trigger-a-function-on-all-images-with-a-class-when-done-loading-in-jquery-3-x",
+      "title": "StackOverflow Answer: How to trigger a function on all images with a class when done loading in JQuery 3.X?",
+      "date": "2020-02-11T00:00:00.000Z",
+      "excerpt": "## Original question: [How to trigger a function on all images with a class when done loading in JQuery 3.X?](http://StackOverflow.com/q/60159689) * * * ## My answer: This is actually working fine. [https://codepen.io/tmdesigned/pen/NWqqXwy",
+      "featured_image": "/img/uploads/2020/11/sologo.png",
+      "tags": [],
+      "file": "/content/posts/stackoverflow-answer-how-to-trigger-a-function-on-all-images-with-a-class-when-done-loading-in-jquery-3-x.md"
+    },
+    {
+      "slug": "stackoverflow-answer-strange-using-react-stateless-components",
+      "title": "StackOverflow Answer: Strange using React stateless components",
+      "date": "2020-02-09T00:00:00.000Z",
+      "excerpt": "## Original question: [Strange using React stateless components](http://StackOverflow.com/q/60131709) * * * ## My answer: In React you can either have class-based components, or function-based components (functional components). Functional ",
+      "featured_image": "/img/uploads/2020/11/sologo.png",
+      "tags": [],
+      "file": "/content/posts/stackoverflow-answer-strange-using-react-stateless-components.md"
+    },
+    {
+      "slug": "stackoverflow-answer-why-does-encoding-an-array-into-json-format-result-in-an-json-object",
+      "title": "StackOverflow Answer: Why does encoding an array into json format result in an json object?",
+      "date": "2020-02-02T00:00:00.000Z",
+      "excerpt": "## Original question: [Why does encoding an array into json format result in an json object?](http://StackOverflow.com/q/60022523) * * * ## My answer: You are starting with an array of 3 arrays, with the indices of 0, 1, and 2. Then you are",
+      "featured_image": "/img/uploads/2020/11/sologo.png",
+      "tags": [],
+      "file": "/content/posts/stackoverflow-answer-why-does-encoding-an-array-into-json-format-result-in-an-json-object.md"
+    },
+    {
+      "slug": "stackoverflow-answer-react-antd-not-able-to-get-value-from-custom-date-picker",
+      "title": "StackOverflow Answer: React Antd not able to get value from custom date picker",
+      "date": "2020-02-02T00:00:00.000Z",
+      "excerpt": "## Original question: [React Antd not able to get value from custom date picker](http://StackOverflow.com/q/60026509) * * * ## My answer: I've not used that library (antd), but looking at the docs for it, using that fieldDecorator adds two ",
+      "featured_image": "/img/uploads/2020/11/sologo.png",
+      "tags": [],
+      "file": "/content/posts/stackoverflow-answer-react-antd-not-able-to-get-value-from-custom-date-picker.md"
+    },
+    {
+      "slug": "stackoverflow-answer-javascript-open-new-window-and-send-the-result-back-to-parent-window",
+      "title": "StackOverflow Answer: Javascript: Open new window and send the result back to parent window",
+      "date": "2020-02-02T00:00:00.000Z",
+      "excerpt": "## Original question: [Javascript: Open new window and send the result back to parent window](http://StackOverflow.com/q/60028236) * * * ## My answer: There is a relationship between the browser windows that is maintained. In the child wind",
+      "featured_image": "/img/uploads/2020/11/sologo.png",
+      "tags": [],
+      "file": "/content/posts/stackoverflow-answer-javascript-open-new-window-and-send-the-result-back-to-parent-window.md"
+    },
+    {
+      "slug": "stackoverflow-answer-how-to-hide-modal-with-jquery",
+      "title": "StackOverflow Answer: how to hide modal with jquery?",
+      "date": "2020-02-02T00:00:00.000Z",
+      "excerpt": "## Original question: [how to hide modal with jquery?](http://StackOverflow.com/q/60027935) * * * ## My answer: You didn't say what your `if` expression needs to be, so I'm not addressing that, but to hide something with jQuery you can just",
+      "featured_image": "/img/uploads/2020/11/sologo.png",
+      "tags": [],
+      "file": "/content/posts/stackoverflow-answer-how-to-hide-modal-with-jquery.md"
+    },
+    {
+      "slug": "stackoverflow-answer-css-works-for-id-but-not-for-class-because-of-bootstrap",
+      "title": "StackOverflow Answer: CSS works for id, but not for class because of bootstrap",
+      "date": "2020-02-02T00:00:00.000Z",
+      "excerpt": "## Original question: [CSS works for id, but not for class because of bootstrap](http://StackOverflow.com/q/60028924) * * * ## My answer: How is bootstrap overriding you? The answer is likely selector specificity, which means it has a highe",
+      "featured_image": "/img/uploads/2020/11/sologo.png",
+      "tags": [],
+      "file": "/content/posts/stackoverflow-answer-css-works-for-id-but-not-for-class-because-of-bootstrap.md"
+    },
+    {
+      "slug": "stackoverflow-answer-php-echo-a-javascript-variable-to-file-txt",
+      "title": "StackOverflow Answer: php echo a javascript variable to file.txt",
+      "date": "2020-02-01T00:00:00.000Z",
+      "excerpt": "## Original question: [php echo a javascript variable to file.txt](http://StackOverflow.com/q/60017947) * * * ## My answer: It seems like what you want is for PHP to write the file with the result of the timezone variable, i.e. that it woul",
+      "featured_image": "/img/uploads/2020/11/sologo.png",
+      "tags": [],
+      "file": "/content/posts/stackoverflow-answer-php-echo-a-javascript-variable-to-file-txt.md"
+    },
+    {
+      "slug": "stackoverflow-answer-javascript-sort-2-object-arrays-on-the-same-field",
+      "title": "StackOverflow Answer: JavaScript - sort 2 object arrays on the same field",
+      "date": "2020-01-30T00:00:00.000Z",
+      "excerpt": "## Original question: [JavaScript - sort 2 object arrays on the same field](http://StackOverflow.com/q/59989923) * * * ## My answer: ``` const output = []; sortedArray.forEach( sortedItem => { const matchingItem = unsortedArray.find( unsort",
+      "featured_image": "/img/uploads/2020/11/sologo.png",
+      "tags": [],
+      "file": "/content/posts/stackoverflow-answer-javascript-sort-2-object-arrays-on-the-same-field.md"
+    },
+    {
+      "slug": "stackoverflow-answer-merge-corresponding-objects-inside-array-js",
+      "title": "StackOverflow Answer: Merge corresponding objects inside array JS",
+      "date": "2020-01-28T00:00:00.000Z",
+      "excerpt": "## Original question: [Merge corresponding objects inside array JS](http://StackOverflow.com/q/59949470) * * * ## My answer: Here's another approach, which is not performance optimized and is less concise than the other answers, but breaks ",
+      "featured_image": "/img/uploads/2020/11/sologo.png",
+      "tags": [],
+      "file": "/content/posts/stackoverflow-answer-merge-corresponding-objects-inside-array-js.md"
+    },
+    {
+      "slug": "stackoverflow-answer-is-creating-a-table-to-store-one-single-row-sign-of-bad-programming",
+      "title": "StackOverflow Answer: Is creating a table to store one single row sign of bad programming?",
+      "date": "2020-01-28T00:00:00.000Z",
+      "excerpt": "## Original question: [Is creating a table to store one single row sign of bad programming?](http://StackOverflow.com/q/59939872) * * * ## My answer: If your question is really just, \"is it a bad design practice to use a database (**edit**:",
+      "featured_image": "/img/uploads/2020/11/sologo.png",
+      "tags": [],
+      "file": "/content/posts/stackoverflow-answer-is-creating-a-table-to-store-one-single-row-sign-of-bad-programming.md"
+    },
+    {
+      "slug": "stackoverflow-answer-why-is-this-throwing-cannot-read-property-length-of-undefined",
+      "title": "StackOverflow Answer: Why is this throwing \"Cannot read property 'length' of undefined\"?",
+      "date": "2020-01-27T00:00:00.000Z",
+      "excerpt": "## Original question: [Why is this throwing \"Cannot read property 'length' of undefined\"?](http://StackOverflow.com/q/59922867) * * * ## My answer: I believe the problem is in your clone function: ``` let selector = $closestOperation.clone(",
+      "featured_image": "/img/uploads/2020/11/sologo.png",
+      "tags": [],
+      "file": "/content/posts/stackoverflow-answer-why-is-this-throwing-cannot-read-property-length-of-undefined.md"
+    },
+    {
+      "slug": "stackoverflow-answer-how-to-get-code-from-another-file-and-write-everything-to-one-file",
+      "title": "StackOverflow Answer: How to get code from another file and write everything to one file?",
+      "date": "2020-01-27T00:00:00.000Z",
+      "excerpt": "## Original question: [How to get code from another file and write everything to one file?](http://StackOverflow.com/q/59930190) * * * ## My answer: The HTML ` Some regular HTML content ```",
+      "featured_image": "/img/uploads/2020/11/sologo.png",
+      "tags": [],
+      "file": "/content/posts/stackoverflow-answer-how-to-get-code-from-another-file-and-write-everything-to-one-file.md"
+    },
+    {
+      "slug": "stackoverflow-answer-after-adding-a-hook-in-functions-php-limit-login-plugin-doesnt-display-value",
+      "title": "StackOverflow Answer: After adding a hook in functions.php, limit login plugin doesn't display value",
+      "date": "2020-01-27T00:00:00.000Z",
+      "excerpt": "## Original question: [After adding a hook in functions.php, limit login plugin doesn't display value](http://StackOverflow.com/q/59929802) * * * ## My answer: First, the `create_function()` function is deprecated. You could try it like thi",
+      "featured_image": "/img/uploads/2020/11/sologo.png",
+      "tags": [],
+      "file": "/content/posts/stackoverflow-answer-after-adding-a-hook-in-functions-php-limit-login-plugin-doesnt-display-value.md"
+    },
+    {
+      "slug": "stackoverflow-answer-wordpress-custom-menu-for-each-user",
+      "title": "StackOverflow Answer: Wordpress custom menu for each user?",
+      "date": "2020-01-25T00:00:00.000Z",
+      "excerpt": "## Original question: [Wordpress custom menu for each user?](http://StackOverflow.com/q/59908758) * * * ## My answer: This is not a built-in feature, but yes, this would be possible on a custom WordPress site (i.e. WordPress.org, not WordPr",
+      "featured_image": "/img/uploads/2020/11/sologo.png",
+      "tags": [],
+      "file": "/content/posts/stackoverflow-answer-wordpress-custom-menu-for-each-user.md"
+    },
+    {
+      "slug": "stackoverflow-answer-uncaught-syntaxerror-unexpected-end-of-input-sid",
+      "title": "StackOverflow Answer: Uncaught SyntaxError: Unexpected end of input - sid",
+      "date": "2020-01-25T00:00:00.000Z",
+      "excerpt": "## Original question: [Uncaught SyntaxError: Unexpected end of input - sid](http://StackOverflow.com/q/59908913) * * * ## My answer: The formatting of your question is a little messed up, but it appears you have two adjacent `jQuery documen",
+      "featured_image": "/img/uploads/2020/11/sologo.png",
+      "tags": [],
+      "file": "/content/posts/stackoverflow-answer-uncaught-syntaxerror-unexpected-end-of-input-sid.md"
+    },
+    {
+      "slug": "stackoverflow-answer-react-native-how-to-render-muliple-images-dynamically-after-fetching-from-multiple-rest-apis",
+      "title": "StackOverflow Answer: React Native: How to render muliple images dynamically after fetching from multiple rest api's",
+      "date": "2020-01-25T00:00:00.000Z",
+      "excerpt": "## Original question: [React Native: How to render muliple images dynamically after fetching from multiple rest api's](http://StackOverflow.com/q/59908834) * * * ## My answer: The way to think about the render() method is that it may run re",
+      "featured_image": "/img/uploads/2020/11/sologo.png",
+      "tags": [],
+      "file": "/content/posts/stackoverflow-answer-react-native-how-to-render-muliple-images-dynamically-after-fetching-from-multiple-rest-apis.md"
+    },
+    {
+      "slug": "stackoverflow-answer-cloning-rows-of-a-table",
+      "title": "StackOverflow Answer: Cloning Rows of a table",
+      "date": "2020-01-24T00:00:00.000Z",
+      "excerpt": "## Original question: [Cloning Rows of a table](http://StackOverflow.com/q/59894862) * * * ## My answer: A ` ` with no type= property specified is by default a \"submit\" type button. That's why you'll often see the odd-looking ` `. This is l",
+      "featured_image": "/img/uploads/2020/11/sologo.png",
+      "tags": [],
+      "file": "/content/posts/stackoverflow-answer-cloning-rows-of-a-table.md"
+    },
+    {
+      "slug": "stackoverflow-answer-why-reorder-not-working-after-button-click",
+      "title": "StackOverflow Answer: Why reorder not working after button click?",
+      "date": "2020-01-22T00:00:00.000Z",
+      "excerpt": "## Original question: [Why reorder not working after button click?](http://StackOverflow.com/q/59858965) * * * ## My answer: Your parent file (App.js) has the menu data and passes it along to the child file (Header.js). What is sent, howeve",
+      "featured_image": "/img/uploads/2020/11/sologo.png",
+      "tags": [],
+      "file": "/content/posts/stackoverflow-answer-why-reorder-not-working-after-button-click.md"
+    },
+    {
+      "slug": "stackoverflow-answer-twitter-api-tells-me-media-type-unrecognized-for-images-that-always-worked",
+      "title": "StackOverflow Answer: Twitter API tells me \" media type unrecognized.\" for images that always worked",
+      "date": "2020-01-22T00:00:00.000Z",
+      "excerpt": "## Original question: [Twitter API tells me \" media type unrecognized.\" for images that always worked](http://StackOverflow.com/q/59858831) * * * ## My answer: Twitter's documentation states: > Ensure the POST is a multipart/form-data reque",
+      "featured_image": "/img/uploads/2020/11/sologo.png",
+      "tags": [],
+      "file": "/content/posts/stackoverflow-answer-twitter-api-tells-me-media-type-unrecognized-for-images-that-always-worked.md"
+    },
+    {
+      "slug": "stackoverflow-answer-currentvalue-indexof-is-not-a-function-at-getvalueforcheckbox-in-formik",
+      "title": "StackOverflow Answer: currentValue.indexOf is not a function at getValueForCheckbox in Formik",
+      "date": "2020-01-22T00:00:00.000Z",
+      "excerpt": "## Original question: [currentValue.indexOf is not a function at getValueForCheckbox in Formik](http://StackOverflow.com/q/59859300) * * * ## My answer: We can't see your \"data\", which would be helpful, but in short, the library you are usi",
+      "featured_image": "/img/uploads/2020/11/sologo.png",
+      "tags": [],
+      "file": "/content/posts/stackoverflow-answer-currentvalue-indexof-is-not-a-function-at-getvalueforcheckbox-in-formik.md"
+    },
+    {
+      "slug": "stackoverflow-answer-access-to-the-endpoints-wp-api-rest-title-post-rendered-inreact-app",
+      "title": "StackOverflow Answer: access to the endpoints wp api rest title post rendered inreact app",
+      "date": "2020-01-22T00:00:00.000Z",
+      "excerpt": "## Original question: [access to the endpoints wp api rest title post rendered inreact app](http://StackOverflow.com/q/59850755) * * * ## My answer: In principle, what you have shown should work. The response of that WP API endpoint does in",
+      "featured_image": "/img/uploads/2020/11/sologo.png",
+      "tags": [],
+      "file": "/content/posts/stackoverflow-answer-access-to-the-endpoints-wp-api-rest-title-post-rendered-inreact-app.md"
+    },
+    {
+      "slug": "what-do-board-games-have-to-teach-us-about-creating-for-the-web",
+      "title": "What do board games have to teach us about creating for the web?",
+      "date": "2019-11-03T00:00:00.000Z",
+      "excerpt": "This is a video recording of my WordCamp US 2019 talk, \"WordPress with Friends: What do Board Games Teach Us about Creating for the Web?\" presented on Nov. 1, 2019 in Saint Louis. I enjoyed presenting and meeting a bunch of great people dur",
+      "featured_image": "/img/uploads/2019/11/0.jpeg",
+      "tags": [
+        "WordPress"
+      ],
+      "file": "/content/posts/what-do-board-games-have-to-teach-us-about-creating-for-the-web.md"
+    },
+    {
+      "slug": "focusing-in-on-javascripts-filter-map-and-reduce",
+      "title": "Focusing in on JavaScript's Filter, Map, and Reduce",
+      "date": "2019-10-27T00:00:00.000Z",
+      "excerpt": "Creating applications frequently involves lists, or collections of data that we want to present to a user. For instance, I spent years making websites for property management companies. Each site was a list of pages, created by a list of us",
+      "featured_image": "/img/uploads/2019/10/road-nature-hand-path.jpg",
+      "tags": [
+        "JavaScript"
+      ],
+      "file": "/content/posts/focusing-in-on-javascripts-filter-map-and-reduce.md"
+    },
+    {
+      "slug": "revisiting-react-now-with-hooks",
+      "title": "Revisiting React, now with Hooks--and experience",
+      "date": "2019-07-28T00:00:00.000Z",
+      "excerpt": "I first learned React in 2015, when it had been out in the Open Source world for just a couple of years. My first experience was...rocky, to say the least. It was the first full JavaScript framework I learned, which itself requires a major ",
+      "featured_image": "/img/uploads/2019/07/react.png",
+      "tags": [],
+      "file": "/content/posts/revisiting-react-now-with-hooks.md"
+    },
+    {
+      "slug": "wordpress-answer-exclude-certain-template-from-wp_list_pages",
+      "title": "Wordpress Answer: Exclude certain template from wp_list_pages",
+      "date": "2019-04-26T00:00:00.000Z",
+      "excerpt": "## Original question: [Exclude certain template from wp\\_list\\_pages](http://Wordpress.StackExchange.com/q/336402) * * * ## My answer: For children pages to show, the `'hierarchical' => 0` option must also be set in your get\\_pages() functi",
+      "featured_image": "/img/uploads/2020/11/sologo.png",
+      "tags": [],
+      "file": "/content/posts/wordpress-answer-exclude-certain-template-from-wp_list_pages.md"
+    },
+    {
+      "slug": "wordpress-answer-php-code-in-page-template-vs-functions",
+      "title": "Wordpress Answer: PHP code in page template vs functions",
+      "date": "2019-04-25T00:00:00.000Z",
+      "excerpt": "## Original question: [PHP code in page template vs functions](http://Wordpress.StackExchange.com/q/308372) * * * ## My answer: In spite of no 'official' answers, this question is still rather popular, so a year later I will post my solidif",
+      "featured_image": "/img/uploads/2020/11/sologo.png",
+      "tags": [],
+      "file": "/content/posts/wordpress-answer-php-code-in-page-template-vs-functions.md"
+    },
+    {
+      "slug": "the-right-perspective-for-contributing-to-wordpress",
+      "title": "The Right Perspective for Contributing to WordPress",
+      "date": "2019-04-20T00:00:00.000Z",
+      "excerpt": "## Who is \"they\"? I've been using WordPress for 8 years, and developing custom themes and plugins for 3. In that time I've come to greatly appreciate the versatility and growth of the platform, which is not only being updated but evolving. ",
+      "featured_image": "/img/uploads/2019/04/sergi-kabrera-705414-unsplash.jpg",
+      "tags": [
+        "WordPress"
+      ],
+      "file": "/content/posts/the-right-perspective-for-contributing-to-wordpress.md"
+    },
+    {
+      "slug": "wordpress-answer-problem-adding-sidebar-to-underscores-theme",
+      "title": "Wordpress Answer: Problem adding sidebar to Underscores theme",
+      "date": "2019-04-18T00:00:00.000Z",
+      "excerpt": "## Original question: [Problem adding sidebar to Underscores theme](http://Wordpress.StackExchange.com/q/334684) * * * ## My answer: Template files are _included_, not called like a function. Even though you called `get_sidebar()`, behind t",
+      "featured_image": "/img/uploads/2020/11/sologo.png",
+      "tags": [],
+      "file": "/content/posts/wordpress-answer-problem-adding-sidebar-to-underscores-theme.md"
+    },
+    {
+      "slug": "wordpress-answer-remove-slider-mobile-not-via-css",
+      "title": "Wordpress Answer: remove slider mobile not via css",
+      "date": "2019-04-07T00:00:00.000Z",
+      "excerpt": "## Original question: [remove slider mobile not via css](http://Wordpress.StackExchange.com/q/333714) * * * ## My answer: This is one of those problems that seems like it should have a simple solution, but really doesn't. There are options,",
+      "featured_image": "/img/uploads/2020/11/sologo.png",
+      "tags": [],
+      "file": "/content/posts/wordpress-answer-remove-slider-mobile-not-via-css.md"
+    },
+    {
+      "slug": "wordpress-answer-normal-php-array-for-exclude-section-of-wordpress-query",
+      "title": "Wordpress Answer: Normal PHP array for exclude section of WordPress query?",
+      "date": "2019-04-06T00:00:00.000Z",
+      "excerpt": "## Original question: [Normal PHP array for exclude section of WordPress query?](http://Wordpress.StackExchange.com/q/333600) * * * ## My answer: You're just seeing the indices (indexes). ``` 1 [1] => 2 [2] => 3 [3] => 4 ) */ ```",
+      "featured_image": "/img/uploads/2020/11/sologo.png",
+      "tags": [],
+      "file": "/content/posts/wordpress-answer-normal-php-array-for-exclude-section-of-wordpress-query.md"
+    },
+    {
+      "slug": "wordpress-answer-how-to-make-an-embeded-a-youtube-video-from-custom-field-text-responsive-to-screen-size",
+      "title": "Wordpress Answer: How to make an embeded a Youtube video from custom field text responsive to screen size?",
+      "date": "2019-04-04T00:00:00.000Z",
+      "excerpt": "## Original question: [How to make an embeded a Youtube video from custom field text responsive to screen size?](http://Wordpress.StackExchange.com/q/333448) * * * ## My answer: Welcome to WordPress StackExchange. This is really an HTML/CSS",
+      "featured_image": "/img/uploads/2020/11/sologo.png",
+      "tags": [],
+      "file": "/content/posts/wordpress-answer-how-to-make-an-embeded-a-youtube-video-from-custom-field-text-responsive-to-screen-size.md"
+    },
+    {
+      "slug": "escaping-outputs-its-not-just-about-security",
+      "title": "Sanitizing inputs and escaping outputs: it's not just about security",
+      "date": "2019-04-03T00:00:00.000Z",
+      "excerpt": "WordPress, now representing 33%+ of the top websites in the world, is a constant target for hackers and other malicious folk. The WordPress community does a great job of pushing updates to the core code, and even taking proactive steps to p",
+      "featured_image": "/img/uploads/2019/04/pexels-photo-545014.jpeg",
+      "tags": [
+        "WordPress"
+      ],
+      "file": "/content/posts/escaping-outputs-its-not-just-about-security.md"
+    },
+    {
+      "slug": "wordpress-answer-why-is-an-action-callback-function-from-an-instance-of-a-class-always-invoking-the-same-function-from-an-instance",
+      "title": "Wordpress Answer: Why is an action callback function from an instance of a class always invoking the same function from an instance?",
+      "date": "2019-04-02T00:00:00.000Z",
+      "excerpt": "## Original question: [Why is an action callback function from an instance of a class always invoking the same function from an instance?](http://Wordpress.StackExchange.com/q/333166) * * * ## My answer: It's possible I'm misunderstanding y",
+      "featured_image": "/img/uploads/2020/11/sologo.png",
+      "tags": [],
+      "file": "/content/posts/wordpress-answer-why-is-an-action-callback-function-from-an-instance-of-a-class-always-invoking-the-same-function-from-an-instance.md"
+    },
+    {
+      "slug": "wordpress-answer-how-to-parse-an-array-of-elements-in-gutenberg-block",
+      "title": "Wordpress Answer: How to Parse an Array of Elements in Gutenberg Block",
+      "date": "2019-03-31T00:00:00.000Z",
+      "excerpt": "## Original question: [How to Parse an Array of Elements in Gutenberg Block](http://Wordpress.StackExchange.com/q/333016) * * * ## My answer: When you set the attribute's source to children, it gives you DOM elements, i.e. including the wra",
+      "featured_image": "/img/uploads/2020/11/sologo.png",
+      "tags": [],
+      "file": "/content/posts/wordpress-answer-how-to-parse-an-array-of-elements-in-gutenberg-block.md"
+    },
+    {
+      "slug": "wordpress-answer-deleling-wordpress-posts-permanently-still-have-ids",
+      "title": "Wordpress Answer: Deleling wordpress posts permanently still have IDs",
+      "date": "2019-03-31T00:00:00.000Z",
+      "excerpt": "## Original question: [Deleling wordpress posts permanently still have IDs](http://Wordpress.StackExchange.com/q/333023) * * * ## My answer: Even if you find a way to reset the post and pretend it didn't happen, you **shouldn't**. WordPress",
+      "featured_image": "/img/uploads/2020/11/sologo.png",
+      "tags": [],
+      "file": "/content/posts/wordpress-answer-deleling-wordpress-posts-permanently-still-have-ids.md"
+    },
+    {
+      "slug": "wordpress-answer-show-post-updated-date-instead-of-published",
+      "title": "Wordpress Answer: Show post updated date instead of published",
+      "date": "2019-03-28T00:00:00.000Z",
+      "excerpt": "## Original question: [Show post updated date instead of published](http://Wordpress.StackExchange.com/q/332781) * * * ## My answer: get\\_the\\_modified\\_date should do what you're looking for. I am guessing that perhaps you are struggling a",
+      "featured_image": "/img/uploads/2020/11/sologo.png",
+      "tags": [],
+      "file": "/content/posts/wordpress-answer-show-post-updated-date-instead-of-published.md"
+    },
+    {
+      "slug": "wordpress-answer-how-publish-post-from-pending-status",
+      "title": "Wordpress Answer: How publish post from pending status",
+      "date": "2019-03-28T00:00:00.000Z",
+      "excerpt": "## Original question: [How publish post from pending status](http://Wordpress.StackExchange.com/q/332785) * * * ## My answer: When WordPress gives you errors such as that the post needs an author and permalink, it is best to figure out a wa",
+      "featured_image": "/img/uploads/2020/11/sologo.png",
+      "tags": [],
+      "file": "/content/posts/wordpress-answer-how-publish-post-from-pending-status.md"
+    },
+    {
+      "slug": "wordpress-answer-write-to-remove-from-default-htaccess-file-from-plugin",
+      "title": "Wordpress Answer: Write to / remove from default .htaccess file from plugin?",
+      "date": "2019-03-27T00:00:00.000Z",
+      "excerpt": "## Original question: [Write to / remove from default .htaccess file from plugin?](http://Wordpress.StackExchange.com/q/332675) * * * ## My answer: Almost all of your code is correct. I didn't even know about the insert\\_with\\_markers funct",
+      "featured_image": "/img/uploads/2020/11/sologo.png",
+      "tags": [],
+      "file": "/content/posts/wordpress-answer-write-to-remove-from-default-htaccess-file-from-plugin.md"
+    },
+    {
+      "slug": "wordpress-answer-why-escape-if-the_content-isnt",
+      "title": "Wordpress Answer: Why escape if the_content isnt?",
+      "date": "2019-03-27T00:00:00.000Z",
+      "excerpt": "## Original question: [Why escape if the\\_content isnt?](http://Wordpress.StackExchange.com/q/332740) * * * ## My answer: The built in function `the_content` runs through several filters, but does not escape output. It would be difficult fo",
+      "featured_image": "/img/uploads/2020/11/sologo.png",
+      "tags": [],
+      "file": "/content/posts/wordpress-answer-why-escape-if-the_content-isnt.md"
+    },
+    {
+      "slug": "wordpress-answer-mutiple-select-only-posting-1-value",
+      "title": "Wordpress Answer: Mutiple Select only POSTing 1 value",
+      "date": "2019-03-27T00:00:00.000Z",
+      "excerpt": "## Original question: [Mutiple Select only POSTing 1 value](http://Wordpress.StackExchange.com/q/332687) * * * ## My answer: Try adding square brackets after the select element's name: ``` ```",
+      "featured_image": "/img/uploads/2020/11/sologo.png",
+      "tags": [],
+      "file": "/content/posts/wordpress-answer-mutiple-select-only-posting-1-value.md"
+    },
+    {
+      "slug": "wordpress-answer-i-need-help-locating-a-url-that-is-on-my-site-map-but-that-i-cant-find-in-my-wordpress-dashboard",
+      "title": "Wordpress Answer: I need help locating a URL that is on my site map, but that I can't find in my Wordpress dashboard",
+      "date": "2019-03-27T00:00:00.000Z",
+      "excerpt": "## Original question: [I need help locating a URL that is on my site map, but that I can't find in my Wordpress dashboard](http://Wordpress.StackExchange.com/q/332766) * * * ## My answer: Keep in mind there's really only a few **actual** pa",
+      "featured_image": "/img/uploads/2020/11/sologo.png",
+      "tags": [],
+      "file": "/content/posts/wordpress-answer-i-need-help-locating-a-url-that-is-on-my-site-map-but-that-i-cant-find-in-my-wordpress-dashboard.md"
+    },
+    {
+      "slug": "wordpress-answer-can-i-clone-plugin-folder-to-another-directory-so-that-i-dont-have-to-reinstall-them",
+      "title": "Wordpress Answer: Can I clone plugin folder to another directory so that I don't have to reinstall them?",
+      "date": "2019-03-24T00:00:00.000Z",
+      "excerpt": "## Original question: [Can I clone plugin folder to another directory so that I don't have to reinstall them?](http://Wordpress.StackExchange.com/q/332471) * * * ## My answer: Sure you can copy the folders and their contents over. A few cav",
+      "featured_image": "/img/uploads/2020/11/sologo.png",
+      "tags": [],
+      "file": "/content/posts/wordpress-answer-can-i-clone-plugin-folder-to-another-directory-so-that-i-dont-have-to-reinstall-them.md"
+    },
+    {
+      "slug": "wordpress-answer-is-echo-get_the_term_list-and-get_field-in-a-template-file-considered-safe",
+      "title": "Wordpress Answer: Is echo get_the_term_list and get_field in a template file considered safe?",
+      "date": "2019-03-23T00:00:00.000Z",
+      "excerpt": "## Original question: [Is echo get\\_the\\_term\\_list and get\\_field in a template file considered safe?](http://Wordpress.StackExchange.com/q/332382) * * * ## My answer: Well I typed up an answer yesterday then deleted it, hoping that someon",
+      "featured_image": "/img/uploads/2020/11/sologo.png",
+      "tags": [],
+      "file": "/content/posts/wordpress-answer-is-echo-get_the_term_list-and-get_field-in-a-template-file-considered-safe.md"
+    },
+    {
+      "slug": "wordpress-answer-how-to-make-front-page-temporarily-show-content-of-internal-page",
+      "title": "Wordpress Answer: How to make front page temporarily show content of internal page",
+      "date": "2019-03-23T00:00:00.000Z",
+      "excerpt": "## Original question: [How to make front page temporarily show content of internal page](http://Wordpress.StackExchange.com/q/332387) * * * ## My answer: If you want both a posts loop and ACF fields on a page, I _believe_ you need to have a",
+      "featured_image": "/img/uploads/2020/11/sologo.png",
+      "tags": [],
+      "file": "/content/posts/wordpress-answer-how-to-make-front-page-temporarily-show-content-of-internal-page.md"
+    },
+    {
+      "slug": "wordpress-answer-when-to-check-for-max_num_pages-using-wordpress-rest-api",
+      "title": "Wordpress Answer: When to check for max_num_pages using Wordpress REST API?",
+      "date": "2019-03-22T00:00:00.000Z",
+      "excerpt": "## Original question: [When to check for max\\_num\\_pages using Wordpress REST API?](http://Wordpress.StackExchange.com/q/332328) * * * ## My answer: `pre_get_posts` does fire for REST requests. After copying your function and stepping throu",
+      "featured_image": "/img/uploads/2020/11/sologo.png",
+      "tags": [],
+      "file": "/content/posts/wordpress-answer-when-to-check-for-max_num_pages-using-wordpress-rest-api.md"
+    },
+    {
+      "slug": "wordpress-answer-acf-url-behavior-duplicating-links",
+      "title": "Wordpress Answer: ACF URL behavior, duplicating links",
+      "date": "2019-03-22T00:00:00.000Z",
+      "excerpt": "## Original question: [ACF URL behavior, duplicating links](http://Wordpress.StackExchange.com/q/332297) * * * ## My answer: It's actually an HTML issue, not an ACF one. You can't have nested \"a\" tags. If you do, browsers try to rationalize",
+      "featured_image": "/img/uploads/2020/11/sologo.png",
+      "tags": [],
+      "file": "/content/posts/wordpress-answer-acf-url-behavior-duplicating-links.md"
+    },
+    {
+      "slug": "wordpress-answer-cannot-save-changes-after-updating-url-settings",
+      "title": "Wordpress Answer: Cannot Save Changes After Updating URL Settings",
+      "date": "2019-03-21T00:00:00.000Z",
+      "excerpt": "## Original question: [Cannot Save Changes After Updating URL Settings](http://Wordpress.StackExchange.com/q/332250) * * * ## My answer: This indicates that the SSL certificate was not installed correctly, or that the server is not configur",
+      "featured_image": "/img/uploads/2020/11/sologo.png",
+      "tags": [],
+      "file": "/content/posts/wordpress-answer-cannot-save-changes-after-updating-url-settings.md"
+    },
+    {
+      "slug": "wordpress-answer-send-admin-new-order-email-to-logged-in-user-as-well",
+      "title": "Wordpress Answer: Send admin new order email to logged in user as well",
+      "date": "2019-03-20T00:00:00.000Z",
+      "excerpt": "## Original question: [Send admin new order email to logged in user as well](http://Wordpress.StackExchange.com/q/332157) * * * ## My answer: What you have makes sense, except that your variable names dont match. You have $object in your fu",
+      "featured_image": "/img/uploads/2020/11/sologo.png",
+      "tags": [],
+      "file": "/content/posts/wordpress-answer-send-admin-new-order-email-to-logged-in-user-as-well.md"
+    },
+    {
+      "slug": "wordpress-answer-register-jquery-oop-wp",
+      "title": "Wordpress Answer: Register jQuery - OOP WP",
+      "date": "2019-03-18T00:00:00.000Z",
+      "excerpt": "## Original question: [Register jQuery - OOP WP](http://Wordpress.StackExchange.com/q/331985) * * * ## My answer: You are setting your script to be added at the wp\\_head action. jQuery, along with most other scripts, are loaded as part of t",
+      "featured_image": "/img/uploads/2020/11/sologo.png",
+      "tags": [],
+      "file": "/content/posts/wordpress-answer-register-jquery-oop-wp.md"
+    },
+    {
+      "slug": "wordpress-answer-is-the-root-index-php-file-part-of-the-core",
+      "title": "Wordpress Answer: Is the root index.php file part of the Core?",
+      "date": "2019-03-18T00:00:00.000Z",
+      "excerpt": "## Original question: [Is the root index.php file part of the Core?](http://Wordpress.StackExchange.com/q/331981) * * * ## My answer: Yes, index.php is part of core and is liable to be overwritten. In fact, if you look at the [process to ma",
+      "featured_image": "/img/uploads/2020/11/sologo.png",
+      "tags": [],
+      "file": "/content/posts/wordpress-answer-is-the-root-index-php-file-part-of-the-core.md"
+    },
+    {
+      "slug": "wordpress-answer-how-to-add-extra-get-parameters-to-post-to-url-with-add_rewrite_rule",
+      "title": "Wordpress Answer: how to add extra GET parameters to post to url with add_rewrite_rule?",
+      "date": "2019-03-18T00:00:00.000Z",
+      "excerpt": "## Original question: [how to add extra GET parameters to post to url with add\\_rewrite\\_rule?](http://Wordpress.StackExchange.com/q/331941) * * * ## My answer: You want to use the add\\_rewrite\\_endpoint since what you are concerned with is",
+      "featured_image": "/img/uploads/2020/11/sologo.png",
+      "tags": [],
+      "file": "/content/posts/wordpress-answer-how-to-add-extra-get-parameters-to-post-to-url-with-add_rewrite_rule.md"
+    },
+    {
+      "slug": "wordpress-answer-custom-html-title-based-on-url-parameter",
+      "title": "Wordpress Answer: Custom HTML title based on URL parameter",
+      "date": "2019-03-18T00:00:00.000Z",
+      "excerpt": "## Original question: [Custom HTML title based on URL parameter](http://Wordpress.StackExchange.com/q/331937) * * * ## My answer: Another approach that may be a bit more opaque to your users is to look at the referrer\\_url. This is a server",
+      "featured_image": "/img/uploads/2020/11/sologo.png",
+      "tags": [],
+      "file": "/content/posts/wordpress-answer-custom-html-title-based-on-url-parameter.md"
+    },
+    {
+      "slug": "wordpress-answer-get-categorys-parent-category-while-using-get_the_category_list",
+      "title": "Wordpress Answer: Get category's parent category while using get_the_category_list",
+      "date": "2019-03-17T00:00:00.000Z",
+      "excerpt": "## Original question: [Get category's parent category while using get\\_the\\_category\\_list](http://Wordpress.StackExchange.com/q/331879) * * * ## My answer: get\\_the\\_category\\_list() returns a formatted list of category names, which does n",
+      "featured_image": "/img/uploads/2020/11/sologo.png",
+      "tags": [],
+      "file": "/content/posts/wordpress-answer-get-categorys-parent-category-while-using-get_the_category_list.md"
+    },
+    {
+      "slug": "wordpress-answer-setting-custom-canonical-urls",
+      "title": "Wordpress Answer: Setting custom canonical urls",
+      "date": "2019-03-14T00:00:00.000Z",
+      "excerpt": "## Original question: [Setting custom canonical urls](http://Wordpress.StackExchange.com/q/331598) * * * ## My answer: It depends on how your canonical URLs are being written to the page. In your theme's header you may find something like: ",
+      "featured_image": "/img/uploads/2020/11/sologo.png",
+      "tags": [],
+      "file": "/content/posts/wordpress-answer-setting-custom-canonical-urls.md"
+    },
+    {
+      "slug": "wordpress-answer-wordpress-plugin-php-file-processing-form",
+      "title": "Wordpress Answer: wordpress plugin php file processing form",
+      "date": "2019-03-13T00:00:00.000Z",
+      "excerpt": "## Original question: [wordpress plugin php file processing form](http://Wordpress.StackExchange.com/q/331532) * * * ## My answer: The form action is the _file_ that handles the form, which you can see is the admin-post.php file in your Wor",
+      "featured_image": "/img/uploads/2020/11/sologo.png",
+      "tags": [],
+      "file": "/content/posts/wordpress-answer-wordpress-plugin-php-file-processing-form.md"
+    },
+    {
+      "slug": "wordpress-answer-xdebug-connects-but-wont-break-in-wordpress-with-vvv",
+      "title": "Wordpress Answer: xdebug connects but won't break in WordPress with vvv",
+      "date": "2019-03-11T00:00:00.000Z",
+      "excerpt": "## Original question: [xdebug connects but won't break in WordPress with vvv](http://Wordpress.StackExchange.com/q/331191) * * * ## My answer: In my case it turned out to be a path mapping issue. Adding... ``` \"pathMappings\" : { \"/srv/www\" ",
+      "featured_image": "/img/uploads/2020/11/sologo.png",
+      "tags": [],
+      "file": "/content/posts/wordpress-answer-xdebug-connects-but-wont-break-in-wordpress-with-vvv.md"
+    },
+    {
+      "slug": "wordpress-answer-pass-wordpress-variable-to-the-next-page",
+      "title": "Wordpress Answer: Pass Wordpress variable to the next page",
+      "date": "2019-03-11T00:00:00.000Z",
+      "excerpt": "## Original question: [Pass Wordpress variable to the next page](http://Wordpress.StackExchange.com/q/331313) * * * ## My answer: If it is working with a literal string (\"example\") but not with the variable, we can assume that the issue is ",
+      "featured_image": "/img/uploads/2020/11/sologo.png",
+      "tags": [],
+      "file": "/content/posts/wordpress-answer-pass-wordpress-variable-to-the-next-page.md"
+    },
+    {
+      "slug": "wordpress-answer-how-to-redirect-wordpress-home-page-to-custom-static-html-page",
+      "title": "Wordpress Answer: How to redirect Wordpress home page to custom static HTML page",
+      "date": "2019-03-09T00:00:00.000Z",
+      "excerpt": "## Original question: [How to redirect Wordpress home page to custom static HTML page](http://Wordpress.StackExchange.com/q/331121) * * * ## My answer: WordPress relies on all WordPress requests being routed to index.php, which kicks off th",
+      "featured_image": "/img/uploads/2020/11/sologo.png",
+      "tags": [],
+      "file": "/content/posts/wordpress-answer-how-to-redirect-wordpress-home-page-to-custom-static-html-page.md"
+    },
+    {
+      "slug": "wordpress-answer-add_action-publish_pelicula-post_published_notification-10-2-does-not-trigger-propperly",
+      "title": "Wordpress Answer: add_action( 'publish_pelicula', 'post_published_notification', 10, 2 ); does not trigger propperly",
+      "date": "2019-03-07T00:00:00.000Z",
+      "excerpt": "## Original question: [add\\_action( 'publish\\_pelicula', 'post\\_published\\_notification', 10, 2 ); does not trigger propperly](http://Wordpress.StackExchange.com/q/330962) * * * ## My answer: Since you are in a class, you need to specify th",
+      "featured_image": "/img/uploads/2020/11/sologo.png",
+      "tags": [],
+      "file": "/content/posts/wordpress-answer-add_action-publish_pelicula-post_published_notification-10-2-does-not-trigger-propperly.md"
+    },
+    {
+      "slug": "wordpress-answer-how-to-use-the-same-custom-page-template-to-iframe-multiple-urls-with-entry-of-new-url-entered-from-backend",
+      "title": "Wordpress Answer: How to use the same custom page template to iframe multiple urls with entry of new url entered from backend",
+      "date": "2019-03-04T00:00:00.000Z",
+      "excerpt": "## Original question: [How to use the same custom page template to iframe multiple urls with entry of new url entered from backend](http://Wordpress.StackExchange.com/q/330544) * * * ## My answer: There are several ways to do what you want.",
+      "featured_image": "/img/uploads/2020/11/sologo.png",
+      "tags": [],
+      "file": "/content/posts/wordpress-answer-how-to-use-the-same-custom-page-template-to-iframe-multiple-urls-with-entry-of-new-url-entered-from-backend.md"
+    },
+    {
+      "slug": "wordpress-answer-why-child-theme-stylesheet-takes-long-time-to-update",
+      "title": "Wordpress Answer: Why child theme stylesheet takes long time to update?",
+      "date": "2019-03-03T00:00:00.000Z",
+      "excerpt": "## Original question: [Why child theme stylesheet takes long time to update?](http://Wordpress.StackExchange.com/q/330468) * * * ## My answer: Browsers cache stylesheets to save bandwidth. In most browsers you can hold CTRL (or CMD on a mac",
+      "featured_image": "/img/uploads/2020/11/sologo.png",
+      "tags": [],
+      "file": "/content/posts/wordpress-answer-why-child-theme-stylesheet-takes-long-time-to-update.md"
+    },
+    {
+      "slug": "wordpress-answer-why-submenu-items-background-color-is-not-changing-by-css",
+      "title": "Wordpress Answer: Why submenu item's background color is not changing by css?",
+      "date": "2019-03-02T00:00:00.000Z",
+      "excerpt": "## Original question: [Why submenu item's background color is not changing by css?](http://Wordpress.StackExchange.com/q/330459) * * * ## My answer: CSS is a game of competing priorities. When two rules conflict, whichever one has the highe",
+      "featured_image": "/img/uploads/2020/11/sologo.png",
+      "tags": [],
+      "file": "/content/posts/wordpress-answer-why-submenu-items-background-color-is-not-changing-by-css.md"
+    },
+    {
+      "slug": "wordpress-answer-build-a-one-page-navigation-within-a-non-one-page-tthemea%c2%b6",
+      "title": "Wordpress Answer: Build a one-page navigation within a non-one-page ttheme”šÄ¶",
+      "date": "2019-03-02T00:00:00.000Z",
+      "excerpt": "## Original question: [Build a one-page navigation within a non-one-page ttheme”šÄ¶](http://Wordpress.StackExchange.com/q/330458) * * * ## My answer: You can do exactly what you suggest. You do not need to create a separate menu or chang",
+      "featured_image": "/img/uploads/2020/11/sologo.png",
+      "tags": [],
+      "file": "/content/posts/wordpress-answer-build-a-one-page-navigation-within-a-non-one-page-tthemea%c2%b6.md"
+    },
+    {
+      "slug": "wordpress-answer-how-to-alter-static-page-text-through-the-theme-customizer-api",
+      "title": "Wordpress Answer: How to alter static Page text through the Theme Customizer API",
+      "date": "2019-03-01T00:00:00.000Z",
+      "excerpt": "## Original question: [How to alter static Page text through the Theme Customizer API](http://Wordpress.StackExchange.com/q/330310) * * * ## My answer: You could put that kind of thing in the Customizer, but I wouldn't. It's probably too mu",
+      "featured_image": "/img/uploads/2020/11/sologo.png",
+      "tags": [],
+      "file": "/content/posts/wordpress-answer-how-to-alter-static-page-text-through-the-theme-customizer-api.md"
+    },
+    {
+      "slug": "wordpress-answer-updraft-plus-migrator-problem",
+      "title": "Wordpress Answer: updraft plus migrator problem",
+      "date": "2019-02-24T00:00:00.000Z",
+      "excerpt": "## Original question: [updraft plus migrator problem](http://Wordpress.StackExchange.com/q/329728) * * * ## My answer: Well, I'm not sure what your Walker\\_Quicklinks\\_Menu class is (presumably a plugin you are using?), but I can help you u",
+      "featured_image": "/img/uploads/2020/11/sologo.png",
+      "tags": [],
+      "file": "/content/posts/wordpress-answer-updraft-plus-migrator-problem.md"
+    },
+    {
+      "slug": "wordpress-answer-change-background-image-on-scroll",
+      "title": "Wordpress Answer: change background image on scroll",
+      "date": "2019-02-24T00:00:00.000Z",
+      "excerpt": "## Original question: [change background image on scroll](http://Wordpress.StackExchange.com/q/329739) * * * ## My answer: Assuming the assets folder is within your theme directory, you need to send the theme directory, which you can get vi",
+      "featured_image": "/img/uploads/2020/11/sologo.png",
+      "tags": [],
+      "file": "/content/posts/wordpress-answer-change-background-image-on-scroll.md"
+    },
+    {
+      "slug": "wordpress-answer-admin_enqueue_scripts-not-working",
+      "title": "Wordpress Answer: admin_enqueue_scripts not working",
+      "date": "2019-02-24T00:00:00.000Z",
+      "excerpt": "## Original question: [admin\\_enqueue\\_scripts not working](http://Wordpress.StackExchange.com/q/329730) * * * ## My answer: If you remove that conditional in the first line of the enqueue function, your scripts should load. I can't see the",
+      "featured_image": "/img/uploads/2020/11/sologo.png",
+      "tags": [],
+      "file": "/content/posts/wordpress-answer-admin_enqueue_scripts-not-working.md"
+    },
+    {
+      "slug": "wordpress-answer-delete-all-href-attribute-in-wordpress-posts",
+      "title": "Wordpress Answer: Delete all href attribute in Wordpress posts",
+      "date": "2019-02-22T00:00:00.000Z",
+      "excerpt": "## Original question: [Delete all href attribute in Wordpress posts](http://Wordpress.StackExchange.com/q/329522) * * * ## My answer: Moving comment to answer: Did you try adding a delimiter around your regex pattern? That's what the little",
+      "featured_image": "/img/uploads/2020/11/sologo.png",
+      "tags": [],
+      "file": "/content/posts/wordpress-answer-delete-all-href-attribute-in-wordpress-posts.md"
+    },
+    {
+      "slug": "wordpress-answer-masonry-grid-with-bootstrap-4",
+      "title": "Wordpress Answer: Masonry grid with bootstrap 4",
+      "date": "2019-02-18T00:00:00.000Z",
+      "excerpt": "## Original question: [Masonry grid with bootstrap 4](http://Wordpress.StackExchange.com/q/329080) * * * ## My answer: You are blending the Bootstrap framework and the Masonry.js library, but asking for help troubleshooting the resulting CS",
+      "featured_image": "/img/uploads/2020/11/sologo.png",
+      "tags": [],
+      "file": "/content/posts/wordpress-answer-masonry-grid-with-bootstrap-4.md"
+    },
+    {
+      "slug": "wordpress-answer-how-to-add-a-same-div-on-every-page",
+      "title": "Wordpress Answer: How to add a same div on every page",
+      "date": "2019-02-18T00:00:00.000Z",
+      "excerpt": "## Original question: [How to add a same div on every page](http://Wordpress.StackExchange.com/q/329107) * * * ## My answer: If a child theme does not have a file (i.e. page.php), WordPress looks in the parent theme for that file. That's mu",
+      "featured_image": "/img/uploads/2020/11/sologo.png",
+      "tags": [],
+      "file": "/content/posts/wordpress-answer-how-to-add-a-same-div-on-every-page.md"
+    },
+    {
+      "slug": "wordpress-answer-allow-direct-access-to-files-folders-within-wordpress-to-replace-wp-admin",
+      "title": "Wordpress Answer: Allow direct access to files/folders within Wordpress to replace wp-admin",
+      "date": "2019-02-18T00:00:00.000Z",
+      "excerpt": "## Original question: [Allow direct access to files/folders within Wordpress to replace wp-admin](http://Wordpress.StackExchange.com/q/329052) * * * ## My answer: Since you asked for recommended approaches... Why code your own custom dashbo",
+      "featured_image": "/img/uploads/2020/11/sologo.png",
+      "tags": [],
+      "file": "/content/posts/wordpress-answer-allow-direct-access-to-files-folders-within-wordpress-to-replace-wp-admin.md"
+    },
+    {
+      "slug": "wordpress-answer-migration-convert-an-existing-site-to-wordpress",
+      "title": "Wordpress Answer: Migration / convert an existing site to WordPress",
+      "date": "2019-02-17T00:00:00.000Z",
+      "excerpt": "## Original question: [Migration / convert an existing site to WordPress](http://Wordpress.StackExchange.com/q/328962) * * * ## My answer: Since it is a custom site and database structure, there is no easy way to import your data into WordP",
+      "featured_image": "/img/uploads/2020/11/sologo.png",
+      "tags": [],
+      "file": "/content/posts/wordpress-answer-migration-convert-an-existing-site-to-wordpress.md"
+    },
+    {
+      "slug": "wordpress-answer-disable-wordpress-archive-conflict-check",
+      "title": "Wordpress Answer: Disable WordPress Archive Conflict Check",
+      "date": "2019-02-17T00:00:00.000Z",
+      "excerpt": "## Original question: [Disable WordPress Archive Conflict Check](http://Wordpress.StackExchange.com/q/328945) * * * ## My answer: If you read a little further down past that code you are thinking about commenting out, you will see that righ",
+      "featured_image": "/img/uploads/2020/11/sologo.png",
+      "tags": [],
+      "file": "/content/posts/wordpress-answer-disable-wordpress-archive-conflict-check.md"
+    },
+    {
+      "slug": "writing-command-line-tools-for-productivity",
+      "title": "Writing command line tools for productivity",
+      "date": "2019-02-16T00:00:00.000Z",
+      "excerpt": "Those who are new to advanced computer usage, whether IT, systems, coding, or another field, are often surprised that so much is done on the command line. (This is only offset, perhaps, by the stereotype of hackers watching reams of text fl",
+      "featured_image": "/img/uploads/2019/04/cogs-gears-machine-159275.jpg",
+      "tags": [
+        "JavaScript",
+        "Workflow"
+      ],
+      "file": "/content/posts/writing-command-line-tools-for-productivity.md"
+    },
+    {
+      "slug": "wordpress-answer-is-therer-any-wordpress-function-to-retrieve-a-specific-html-element-from-post-content",
+      "title": "Wordpress Answer: is therer any wordpress function to retrieve a specific html element from post content",
+      "date": "2019-02-16T00:00:00.000Z",
+      "excerpt": "## Original question: [is therer any wordpress function to retrieve a specific html element from post content](http://Wordpress.StackExchange.com/q/328871) * * * ## My answer: You can try extracting the content of the first H1 tag from your",
+      "featured_image": "/img/uploads/2020/11/sologo.png",
+      "tags": [],
+      "file": "/content/posts/wordpress-answer-is-therer-any-wordpress-function-to-retrieve-a-specific-html-element-from-post-content.md"
+    },
+    {
+      "slug": "wordpress-answer-javascript-only-works-if-browser-developer-tools-panel-is-open",
+      "title": "Wordpress Answer: Javascript only works if browser Developer Tools panel is open",
+      "date": "2019-02-15T00:00:00.000Z",
+      "excerpt": "## Original question: [Javascript only works if browser Developer Tools panel is open](http://Wordpress.StackExchange.com/q/328826) * * * ## My answer: This is really more of a JavaScript question than a WordPress question. You just happen ",
+      "featured_image": "/img/uploads/2020/11/sologo.png",
+      "tags": [],
+      "file": "/content/posts/wordpress-answer-javascript-only-works-if-browser-developer-tools-panel-is-open.md"
+    },
+    {
+      "slug": "wordpress-answer-get_the_content-if-it-contains-multiple-lines-it-results-in-syntaxerror",
+      "title": "Wordpress Answer: get_the_content if it contains multiple lines it results in SyntaxError",
+      "date": "2019-02-15T00:00:00.000Z",
+      "excerpt": "## Original question: [get\\_the\\_content if it contains multiple lines it results in SyntaxError](http://Wordpress.StackExchange.com/q/328749) * * * ## My answer: It sounds like you are directly echoing the php into a JavaScript variable? g",
+      "featured_image": "/img/uploads/2020/11/sologo.png",
+      "tags": [],
+      "file": "/content/posts/wordpress-answer-get_the_content-if-it-contains-multiple-lines-it-results-in-syntaxerror.md"
+    },
+    {
+      "slug": "wordpress-answer-create-custom-perma-link",
+      "title": "Wordpress Answer: Create custom Perma link",
+      "date": "2019-02-15T00:00:00.000Z",
+      "excerpt": "## Original question: [Create custom Perma link](http://Wordpress.StackExchange.com/q/328813) * * * ## My answer: You can add a rewrite rule to WordPress: ``` add_action( 'init', 'wpse_328813_rewrite' ); function wpse_328813_rewrite() { add",
+      "featured_image": "/img/uploads/2020/11/sologo.png",
+      "tags": [],
+      "file": "/content/posts/wordpress-answer-create-custom-perma-link.md"
+    },
+    {
+      "slug": "wordpress-answer-return-to-the-beginning-of-the-results-of-a-for-loop",
+      "title": "Wordpress Answer: Return to the beginning of the results of a for loop",
+      "date": "2019-02-14T00:00:00.000Z",
+      "excerpt": "## Original question: [Return to the beginning of the results of a for loop](http://Wordpress.StackExchange.com/q/328696) * * * ## My answer: You can instantly access any position in an array by specifying the index. i.e. to get the first e",
+      "featured_image": "/img/uploads/2020/11/sologo.png",
+      "tags": [],
+      "file": "/content/posts/wordpress-answer-return-to-the-beginning-of-the-results-of-a-for-loop.md"
+    },
+    {
+      "slug": "wordpress-answer-how-to-use-a-3rd-party-library-to-send-emails",
+      "title": "Wordpress Answer: How to use a 3rd party library to send emails?",
+      "date": "2019-02-14T00:00:00.000Z",
+      "excerpt": "## Original question: [How to use a 3rd party library to send emails?](http://Wordpress.StackExchange.com/q/328681) * * * ## My answer: I think there are two decent options here. ## Let WordPress keep its mail function, but hook in once or ",
+      "featured_image": "/img/uploads/2020/11/sologo.png",
+      "tags": [],
+      "file": "/content/posts/wordpress-answer-how-to-use-a-3rd-party-library-to-send-emails.md"
+    },
+    {
+      "slug": "wordpress-answer-thumbnail-images-missing-in-wp-media-library",
+      "title": "Wordpress Answer: Thumbnail images missing in WP media library",
+      "date": "2019-02-13T00:00:00.000Z",
+      "excerpt": "## Original question: [Thumbnail images missing in WP media library](http://Wordpress.StackExchange.com/q/328569) * * * ## My answer: Deleting the files out of the uploads folder is almost certainly the culprit here. Your theme may have cus",
+      "featured_image": "/img/uploads/2020/11/sologo.png",
+      "tags": [],
+      "file": "/content/posts/wordpress-answer-thumbnail-images-missing-in-wp-media-library.md"
+    },
+    {
+      "slug": "wordpress-answer-javascript-error-when-adding-an-item-to-the-cart",
+      "title": "Wordpress Answer: Javascript error when adding an item to the cart",
+      "date": "2019-02-12T00:00:00.000Z",
+      "excerpt": "## Original question: [Javascript error when adding an item to the cart](http://Wordpress.StackExchange.com/q/328453) * * * ## My answer: The error I believe you are talking about when adding an item says: ``` Uncaught TypeError: $.parseHTM",
+      "featured_image": "/img/uploads/2020/11/sologo.png",
+      "tags": [],
+      "file": "/content/posts/wordpress-answer-javascript-error-when-adding-an-item-to-the-cart.md"
+    },
+    {
+      "slug": "wordpress-answer-is-it-possible-to-insert-text-into-an-html-tag-using-functions-php",
+      "title": "Wordpress Answer: Is it possible to insert text into an html tag using functions.php?",
+      "date": "2019-02-11T00:00:00.000Z",
+      "excerpt": "## Original question: [Is it possible to insert text into an html tag using functions.php?](http://Wordpress.StackExchange.com/q/328323) * * * ## My answer: You asked, \"the fact that I know the CSS classes 'ought' to be enough right?\" Eh, m",
+      "featured_image": "/img/uploads/2020/11/sologo.png",
+      "tags": [],
+      "file": "/content/posts/wordpress-answer-is-it-possible-to-insert-text-into-an-html-tag-using-functions-php.md"
+    },
+    {
+      "slug": "wordpress-answer-load-more-button-in-plugin",
+      "title": "Wordpress Answer: load more button in plugin",
+      "date": "2019-02-10T00:00:00.000Z",
+      "excerpt": "## Original question: [load more button in plugin](http://Wordpress.StackExchange.com/q/328256) * * * ## My answer: If you want it to work like a true \"load more\" button, then you are going to have to let the posts load in groups without th",
+      "featured_image": "/img/uploads/2020/11/sologo.png",
+      "tags": [],
+      "file": "/content/posts/wordpress-answer-load-more-button-in-plugin.md"
+    },
+    {
+      "slug": "wordpress-answer-i-want-to-customize-the_posts_navigation-function-by-replacing-prev-and-next-with-images",
+      "title": "Wordpress Answer: I want to customize the_posts_navigation function by replacing prev and next with images",
+      "date": "2019-02-10T00:00:00.000Z",
+      "excerpt": "## Original question: [I want to customize the\\_posts\\_navigation function by replacing prev and next with images](http://Wordpress.StackExchange.com/q/328276) * * * ## My answer: You can put svg text right in the prev\\_text and next\\_text.",
+      "featured_image": "/img/uploads/2020/11/sologo.png",
+      "tags": [],
+      "file": "/content/posts/wordpress-answer-i-want-to-customize-the_posts_navigation-function-by-replacing-prev-and-next-with-images.md"
+    },
+    {
+      "slug": "wordpress-answer-specific-custom-child-theme-page",
+      "title": "Wordpress Answer: Specific custom child theme page",
+      "date": "2019-02-09T00:00:00.000Z",
+      "excerpt": "## Original question: [Specific custom child theme page](http://Wordpress.StackExchange.com/q/328188) * * * ## My answer: You have the right idea. Your child theme's copy of front-page.php will take precedence over the parent theme's, with ",
+      "featured_image": "/img/uploads/2020/11/sologo.png",
+      "tags": [],
+      "file": "/content/posts/wordpress-answer-specific-custom-child-theme-page.md"
+    },
+    {
+      "slug": "wordpress-answer-how-to-use-thumbnails-in-gallery",
+      "title": "Wordpress Answer: How to use thumbnails in gallery?",
+      "date": "2019-02-09T00:00:00.000Z",
+      "excerpt": "## Original question: [How to use thumbnails in gallery?](http://Wordpress.StackExchange.com/q/328195) * * * ## My answer: It's an ongoing process. Right now there is not a way to adjust manually the image sizes on the gallery block. It is ",
+      "featured_image": "/img/uploads/2020/11/sologo.png",
+      "tags": [],
+      "file": "/content/posts/wordpress-answer-how-to-use-thumbnails-in-gallery.md"
+    },
+    {
+      "slug": "wordpress-answer-how-to-add-css-class-to-a-specific-set-of-images",
+      "title": "Wordpress Answer: How to add css class to a specific set of images?",
+      "date": "2019-02-09T00:00:00.000Z",
+      "excerpt": "## Original question: [How to add css class to a specific set of images?](http://Wordpress.StackExchange.com/q/327296) * * * ## My answer: It sounds like the easiest option is to add the class you want to the images yourself. You were looki",
+      "featured_image": "/img/uploads/2020/11/sologo.png",
+      "tags": [],
+      "file": "/content/posts/wordpress-answer-how-to-add-css-class-to-a-specific-set-of-images.md"
+    },
+    {
+      "slug": "wordpress-answer-author-date-function-not-working-as-expected",
+      "title": "Wordpress Answer: Author Date Function not working as expected",
+      "date": "2019-02-09T00:00:00.000Z",
+      "excerpt": "## Original question: [Author Date Function not working as expected](http://Wordpress.StackExchange.com/q/328205) * * * ## My answer: Actually your function works as you described. I copied your function into a page template on my site with",
+      "featured_image": "/img/uploads/2020/11/sologo.png",
+      "tags": [],
+      "file": "/content/posts/wordpress-answer-author-date-function-not-working-as-expected.md"
+    },
+    {
+      "slug": "wordpress-answer-theme-causing-ssl-break-on-chrome",
+      "title": "Wordpress Answer: Theme causing SSL break on chrome",
+      "date": "2019-02-08T00:00:00.000Z",
+      "excerpt": "## Original question: [Theme causing SSL break on chrome](http://Wordpress.StackExchange.com/q/328003) * * * ## My answer: Google has marked matx.coderpixel.com as a phishing site. That's not your domain, of course. However you are using re",
+      "featured_image": "/img/uploads/2020/11/sologo.png",
+      "tags": [],
+      "file": "/content/posts/wordpress-answer-theme-causing-ssl-break-on-chrome.md"
+    },
+    {
+      "slug": "wordpress-answer-adding-html-to-the-end-of-every-post-with-the-block-editor",
+      "title": "Wordpress Answer: Adding HTML to the end of every post with the Block Editor",
+      "date": "2019-02-08T00:00:00.000Z",
+      "excerpt": "## Original question: [Adding HTML to the end of every post with the Block Editor](http://Wordpress.StackExchange.com/q/328018) * * * ## My answer: So from a WordPress conceptual point of view, I like the idea of it being a block better. Wi",
+      "featured_image": "/img/uploads/2020/11/sologo.png",
+      "tags": [],
+      "file": "/content/posts/wordpress-answer-adding-html-to-the-end-of-every-post-with-the-block-editor.md"
+    },
+    {
+      "slug": "wordpress-answer-group-posts-by-custom-field",
+      "title": "Wordpress Answer: Group posts by custom field",
+      "date": "2019-02-06T00:00:00.000Z",
+      "excerpt": "## Original question: [Group posts by custom field](http://Wordpress.StackExchange.com/q/327830) * * * ## My answer: You're close. You have: ``` foreach (get_child_pages(wp_get_post_parent_id(get_the_ID())) as $s) { echo ' ID) . '\">' . get_",
+      "featured_image": "/img/uploads/2020/11/sologo.png",
+      "tags": [],
+      "file": "/content/posts/wordpress-answer-group-posts-by-custom-field.md"
+    },
+    {
+      "slug": "wordpress-answer-how-to-align-full-div",
+      "title": "Wordpress Answer: How to align full div",
+      "date": "2019-01-20T00:00:00.000Z",
+      "excerpt": "## Original question: [How to align full div](http://Wordpress.StackExchange.com/q/326169) * * * ## My answer: The main issue you are running into is that you are targeting the wrong element. The parent of .un-post-scoller is what has a lim",
+      "featured_image": "/img/uploads/2020/11/sologo.png",
+      "tags": [],
+      "file": "/content/posts/wordpress-answer-how-to-align-full-div.md"
+    },
+    {
+      "slug": "wordpress-answer-blogs-got-deleted-automatically",
+      "title": "Wordpress Answer: Blogs got Deleted automatically",
+      "date": "2019-01-19T00:00:00.000Z",
+      "excerpt": "## Original question: [Blogs got Deleted automatically](http://Wordpress.StackExchange.com/q/326059) * * * ## My answer: I assume you mean blog _posts_ and not blogs which usually refers to all posts together. Anyways, it sounds like a data",
+      "featured_image": "/img/uploads/2020/11/sologo.png",
+      "tags": [],
+      "file": "/content/posts/wordpress-answer-blogs-got-deleted-automatically.md"
+    },
+    {
+      "slug": "wordpress-answer-setup-a-multisite-to-a-running-website",
+      "title": "Wordpress Answer: Setup a multisite to a running website",
+      "date": "2019-01-18T00:00:00.000Z",
+      "excerpt": "## Original question: [Setup a multisite to a running website](http://Wordpress.StackExchange.com/q/325930) * * * ## My answer: > I enabled the multisite network on my main website ([http://example.com](http://example.com)) added subdomain ",
+      "featured_image": "/img/uploads/2020/11/sologo.png",
+      "tags": [],
+      "file": "/content/posts/wordpress-answer-setup-a-multisite-to-a-running-website.md"
+    },
+    {
+      "slug": "wordpress-answer-custom-archive-template-for-multiple-categories",
+      "title": "Wordpress Answer: Custom Archive Template for Multiple Categories",
+      "date": "2019-01-18T00:00:00.000Z",
+      "excerpt": "## Original question: [Custom Archive Template for Multiple Categories](http://Wordpress.StackExchange.com/q/326012) * * * ## My answer: The simplest way I can think of would be to have the two categories you want to display together groupe",
+      "featured_image": "/img/uploads/2020/11/sologo.png",
+      "tags": [],
+      "file": "/content/posts/wordpress-answer-custom-archive-template-for-multiple-categories.md"
+    },
+    {
+      "slug": "wordpress-answer-set-ogimage-programmatically-in-custom-single-post-with-external-images",
+      "title": "Wordpress Answer: Set og:image programmatically in custom single post with external images",
+      "date": "2019-01-13T00:00:00.000Z",
+      "excerpt": "## Original question: [Set og:image programmatically in custom single post with external images](http://Wordpress.StackExchange.com/q/325449) * * * ## My answer: You could eventually get what you said to happen but it wouldn't **work** reli",
+      "featured_image": "/img/uploads/2020/11/sologo.png",
+      "tags": [],
+      "file": "/content/posts/wordpress-answer-set-ogimage-programmatically-in-custom-single-post-with-external-images.md"
+    },
+    {
+      "slug": "stackoverflow-answer-how-to-use-innerheight-for-div-on-both-window-load-resize",
+      "title": "StackOverflow Answer: How to use innerHeight for div on both window load & resize?",
+      "date": "2019-01-13T00:00:00.000Z",
+      "excerpt": "## Original question: [How to use innerHeight for div on both window load & resize?](http://StackOverflow.com/q/54168155) * * * ## My answer: It's a little unclear exactly how you want the items aligned, but based on what you said it seems ",
+      "featured_image": "/img/uploads/2020/11/sologo.png",
+      "tags": [],
+      "file": "/content/posts/stackoverflow-answer-how-to-use-innerheight-for-div-on-both-window-load-resize.md"
+    },
+    {
+      "slug": "wordpress-answer-correct-way-to-make-static-pages-editable-in-wordpress",
+      "title": "Wordpress Answer: Correct way to make static pages editable in wordpress",
+      "date": "2019-01-07T00:00:00.000Z",
+      "excerpt": "## Original question: [Correct way to make static pages editable in wordpress](http://Wordpress.StackExchange.com/q/324865) * * * ## My answer: This is a little bit of a \"finding the right balance\" kind of question. You are struggling with ",
+      "featured_image": "/img/uploads/2020/11/sologo.png",
+      "tags": [],
+      "file": "/content/posts/wordpress-answer-correct-way-to-make-static-pages-editable-in-wordpress.md"
+    },
+    {
+      "slug": "wordpress-answer-how-can-i-call-an-api-before-user-login",
+      "title": "Wordpress\" Answer: How can I call an api before user login",
+      "date": "2019-01-06T00:00:00.000Z",
+      "excerpt": "## Original question: [How can I call an api before user login](http://Wordpress.StackExchange.com/q/324764) * * * ## My answer: I think this is just a slight mistake on your \"if\" condition ``` $result = preg_split('///','domain.com/api/use",
+      "featured_image": "/img/uploads/2020/11/sologo.png",
+      "tags": [],
+      "file": "/content/posts/wordpress-answer-how-can-i-call-an-api-before-user-login.md"
+    },
+    {
+      "slug": "stackoverflow-answer-how-can-i-set-the-current-tab-in-jquery",
+      "title": "StackOverflow Answer: How can I set the current <li> tab in JQuery",
+      "date": "2019-01-06T00:00:00.000Z",
+      "excerpt": "## Original question: [How can I set the current](http://StackOverflow.com/q/54060922)* [tab in JQuery](http://StackOverflow.com/q/54060922) * * * ## My answer: Like you said, you do need to also specifically add the class 'current' which i",
+      "featured_image": "/img/uploads/2020/11/sologo.png",
+      "tags": [],
+      "file": "/content/posts/stackoverflow-answer-how-can-i-set-the-current-tab-in-jquery.md"
+    },
+    {
+      "slug": "stackoverflow-answer-vue-http-get-w-authorization-makes-2-requests-and-fails-on-ios-only",
+      "title": "StackOverflow Answer: Vue.http.get w/ authorization - makes 2 requests and fails on iOS only",
+      "date": "2018-11-29T00:00:00.000Z",
+      "excerpt": "## Original question: [Vue.http.get w/ authorization - makes 2 requests and fails on iOS only](http://StackOverflow.com/q/53545354) * * * ## My answer: I have to make an authenticated HTTP request using a bearer token. This works flawlessly",
+      "featured_image": "/img/uploads/2020/11/sologo.png",
+      "tags": [],
+      "file": "/content/posts/stackoverflow-answer-vue-http-get-w-authorization-makes-2-requests-and-fails-on-ios-only.md"
+    },
+    {
+      "slug": "stackoverflow-answer-multiple-functions-returning-promises",
+      "title": "StackOverflow Answer: Multiple functions returning promises",
+      "date": "2018-11-02T00:00:00.000Z",
+      "excerpt": "## Original question: [Multiple functions returning promises](http://StackOverflow.com/q/53120080) * * * ## My answer: I have an HTTP helper that returns a promise for each request. Sometimes those requests depend on each other. I am confus",
+      "featured_image": "/img/uploads/2020/11/sologo.png",
+      "tags": [],
+      "file": "/content/posts/stackoverflow-answer-multiple-functions-returning-promises.md"
+    },
+    {
+      "slug": "stop-using-is_page-to-conditionally-enqueue-in-wordpress-theres-a-better-way",
+      "title": "Stop using is_page to conditionally enqueue in WordPress. There's a better way!",
+      "date": "2018-10-17T00:00:00.000Z",
+      "excerpt": "Trivia question: What is the best way to enqueue a script or a stylesheet on a specific page in WordPress? 1. Add the assets directly into header.php or footer.php 2. Add the assets directly via the HTML of the page template 3. Enqueue the ",
+      "featured_image": "/img/uploads/2018/10/hook-243684_1280.jpg",
+      "tags": [],
+      "file": "/content/posts/stop-using-is_page-to-conditionally-enqueue-in-wordpress-theres-a-better-way.md"
+    },
+    {
+      "slug": "clear-code-boundaries-and-event-buses-in-javascript",
+      "title": "Clear code boundaries and event buses in JavaScript",
+      "date": "2018-10-06T00:00:00.000Z",
+      "excerpt": "Writing an application so that every piece of code can affect every other piece is like the wild west. You may be able to \"do more\" but lawlessness will result. Code written like this is difficult to debug, almost impossible to extend, and ",
+      "featured_image": "/img/uploads/2018/10/play-stone-network-networked-interactive-163064.jpeg",
+      "tags": [],
+      "file": "/content/posts/clear-code-boundaries-and-event-buses-in-javascript.md"
+    },
+    {
+      "slug": "a-vue-js-powered-headless-wordpress-progressive-web-app",
+      "title": "A Vue.js powered, headless WordPress Progressive Web App",
+      "date": "2018-09-24T00:00:00.000Z",
+      "excerpt": "It consistently blows my mind how much web developers are continually learning. It's actually one of the things I love about the field, because if I had to always do the same thing the same way, I'd get bored fast. There's always something ",
+      "featured_image": "/img/uploads/2018/09/lighthouse-audits.jpg",
+      "tags": [
+        "JavaScript",
+        "WordPress"
+      ],
+      "file": "/content/posts/a-vue-js-powered-headless-wordpress-progressive-web-app.md"
+    },
+    {
+      "slug": "wordpress-answer-filter-post-content-in-rest-api",
+      "title": "Wordpress Answer: Filter post content in REST API",
+      "date": "2018-09-15T00:00:00.000Z",
+      "excerpt": "## Original question: [Filter post content in REST API](http://Wordpress.StackExchange.com/q/314285) * * * ## My answer: I am trying to allow a plugin to modify the rendered content of posts prior to it being rendered for the WP API, or at ",
+      "featured_image": "/img/uploads/2020/11/sologo.png",
+      "tags": [],
+      "file": "/content/posts/wordpress-answer-filter-post-content-in-rest-api.md"
+    },
+    {
+      "slug": "stackoverflow-answer-parametized-getter-in-vuex-trigger-udpate",
+      "title": "StackOverflow Answer: Parametized getter in Vuex - trigger udpate",
+      "date": "2018-09-03T00:00:00.000Z",
+      "excerpt": "## Original question: [Parametized getter in Vuex - trigger udpate](http://StackOverflow.com/q/52148561) * * * ## My answer: My Vuex store has a collection of data, say 1,000 records. There is a getter with a parameter, getItem, taking an I",
+      "featured_image": "/img/uploads/2020/11/sologo.png",
+      "tags": [],
+      "file": "/content/posts/stackoverflow-answer-parametized-getter-in-vuex-trigger-udpate.md"
+    },
+    {
+      "slug": "stackoverflow-answer-javascript-stopwatch-trouble-displaying-a-leading-digit",
+      "title": "StackOverflow Answer: JavaScript Stopwatch - Trouble Displaying a Leading Digit",
+      "date": "2018-08-30T00:00:00.000Z",
+      "excerpt": "## Original question: [JavaScript Stopwatch - Trouble Displaying a Leading Digit](http://StackOverflow.com/q/52085830) * * * ## My answer: When you do \"0\" + minutes (and seconds, and hours) those variables get automatically converted into a",
+      "featured_image": "/img/uploads/2020/11/sologo.png",
+      "tags": [],
+      "file": "/content/posts/stackoverflow-answer-javascript-stopwatch-trouble-displaying-a-leading-digit.md"
+    },
+    {
+      "slug": "dungeon-generation-with-binary-space-partitioning",
+      "title": "Dungeon Generation with Binary Space Partitioning",
+      "date": "2018-08-22T00:00:00.000Z",
+      "excerpt": "Old 80's games like Rogue and Adventure saw players exploring top-down dungeons, moving from room to room, fighting monsters, and collecting treasure. The games were brutally hard, and I'm not the only one who felt the difficulty made you w",
+      "featured_image": "/img/uploads/2018/09/Screen-Shot-2018-09-22-at-4.42.28-AM.jpg",
+      "tags": [
+        "JavaScript"
+      ],
+      "file": "/content/posts/dungeon-generation-with-binary-space-partitioning.md"
+    },
+    {
+      "slug": "stackoverflow-answer-more-efficient-data-for-grid-like-game-map-in-vue-js",
+      "title": "StackOverflow Answer: More efficient data for grid-like game map in Vue.js",
+      "date": "2018-08-04T00:00:00.000Z",
+      "excerpt": "## Original question: [More efficient data for grid-like game map in Vue.js](http://StackOverflow.com/q/51687662) * * * ## My answer: After more research I found that using the built-in array ( \"push\" to build each row of the 2d array, and ",
+      "featured_image": "/img/uploads/2020/11/sologo.png",
+      "tags": [],
+      "file": "/content/posts/stackoverflow-answer-more-efficient-data-for-grid-like-game-map-in-vue-js.md"
+    },
+    {
+      "slug": "unit-testing-and-test-driven-development-tdd",
+      "title": "Unit Testing and Test Driven Development (TDD)",
+      "date": "2018-06-07T00:00:00.000Z",
+      "excerpt": "Unit Testing allows developers to efficiently--and thoroughly--test individual pieces of their code to make sure it behaves correctly. Since most functions and snippets are written for a specific purpose, it is far too easy and tempting to ",
+      "featured_image": "/img/uploads/2018/09/lab-217043_1280.jpg",
+      "tags": [
+        "JavaScript"
+      ],
+      "file": "/content/posts/unit-testing-and-test-driven-development-tdd.md"
+    },
+    {
+      "slug": "stackoverflow-answer-how-to-prevent-iframe-affecting-browser-history",
+      "title": "StackOverflow Answer: How to prevent iframe affecting browser history",
+      "date": "2018-05-05T00:00:00.000Z",
+      "excerpt": "## Original question: [How to prevent iframe affecting browser history](http://StackOverflow.com/q/27341498) * * * ## My answer: I think there is something else in your code that we're not seeing, because .contentWindow.location.replace wor",
+      "featured_image": "/img/uploads/2020/11/sologo.png",
+      "tags": [],
+      "file": "/content/posts/stackoverflow-answer-how-to-prevent-iframe-affecting-browser-history.md"
+    },
+    {
+      "slug": "css-the-confusing-bits-part-3-positioning",
+      "title": "CSS, The Confusing Bits ”” Part 3: Positioning",
+      "date": "2018-04-08T00:00:00.000Z",
+      "excerpt": "[Part 1 - Series Introduction](https://tmdesigned.com/post/css-the-confusing-bits-part-1-introduction/) [Part 2 - Z-Index](https://tmdesigned.com/post/css-the-confusing-bits-part-2-z-index/) Part 3 - Positioning Part 4 - Height and Width * ",
+      "featured_image": "/img/uploads/2018/04/354px-Cartesian-coordinate-system.svg_.png",
+      "tags": [],
+      "file": "/content/posts/css-the-confusing-bits-part-3-positioning.md"
+    },
+    {
+      "slug": "dry-wordpress-theme-development",
+      "title": "DRY WordPress Theme Development",
+      "date": "2018-03-18T00:00:00.000Z",
+      "excerpt": "DRY (Don't Repeat Yourself) code is a fundamental concept that encourages developers to...well, to not repeat themselves. If two chunks of code do the same thing, it should be abstracted into one chunk of code used twice. The benefits are o",
+      "featured_image": "/img/uploads/2018/03/dry.jpeg",
+      "tags": [
+        "PHP"
+      ],
+      "file": "/content/posts/dry-wordpress-theme-development.md"
+    },
+    {
+      "slug": "stackoverflow-answer-javascript-lists-created-through-user-input-with-a-sort-button",
+      "title": "StackOverflow Answer: Javascript - Lists created through user input with a sort button",
+      "date": "2018-02-28T00:00:00.000Z",
+      "excerpt": "## Original question: [Javascript - Lists created through user input with a sort button](http://StackOverflow.com/q/49026667) * * * ## My answer: You just need to insert it into both lists as each word is added, i.e. where you have: ``` doc",
+      "featured_image": "/img/uploads/2020/11/sologo.png",
+      "tags": [],
+      "file": "/content/posts/stackoverflow-answer-javascript-lists-created-through-user-input-with-a-sort-button.md"
+    },
+    {
+      "slug": "stackoverflow-answer-how-do-i-create-a-hyperlink-inside-an-input-text-field-in-html",
+      "title": "StackOverflow Answer: How do I create a hyperlink inside an input text field in html?",
+      "date": "2018-02-28T00:00:00.000Z",
+      "excerpt": "## Original question: [How do I create a hyperlink inside an input text field in html?](http://StackOverflow.com/q/49018512) * * * ## My answer: An input field's value is stored as plain text, therefore you cannot include HTML (i.e. a link)",
+      "featured_image": "/img/uploads/2020/11/sologo.png",
+      "tags": [],
+      "file": "/content/posts/stackoverflow-answer-how-do-i-create-a-hyperlink-inside-an-input-text-field-in-html.md"
+    },
+    {
+      "slug": "stackoverflow-answer-stuck-on-5-3-4-codehs-program-javascript",
+      "title": "StackOverflow Answer: Stuck on 5.3.4 codeHS program (JavaScript)",
+      "date": "2018-02-10T00:00:00.000Z",
+      "excerpt": "## Original question: [Stuck on 5.3.4 codeHS program (JavaScript)](http://StackOverflow.com/q/48712657) * * * ## My answer: Yes, automated code checkers depend on things like your function being set up just as specified. It is likely expect",
+      "featured_image": "/img/uploads/2020/11/sologo.png",
+      "tags": [],
+      "file": "/content/posts/stackoverflow-answer-stuck-on-5-3-4-codehs-program-javascript.md"
+    },
+    {
+      "slug": "stackoverflow-answer-scrollable-flex-box-child-issue-in-ie11-edge",
+      "title": "StackOverflow Answer: Scrollable Flex-box Child issue in IE11/Edge",
+      "date": "2018-02-09T00:00:00.000Z",
+      "excerpt": "## Original question: [Scrollable Flex-box Child issue in IE11/Edge](http://StackOverflow.com/q/48709343) * * * ## My answer: There is a known bug in IE where it gets confused about heights of flex items. Basically, the flex-item can't acce",
+      "featured_image": "/img/uploads/2020/11/sologo.png",
+      "tags": [],
+      "file": "/content/posts/stackoverflow-answer-scrollable-flex-box-child-issue-in-ie11-edge.md"
+    },
+    {
+      "slug": "stackoverflow-answer-are-there-other-options-besides-text-aligncenter-for-centering-things-in-a-div",
+      "title": "StackOverflow Answer: Are there other options besides \"text-align:center;\" for centering things in a DIV?",
+      "date": "2018-02-08T00:00:00.000Z",
+      "excerpt": "## Original question: [Are there other options besides \"text-align:center;\" for centering things in a DIV?](http://StackOverflow.com/q/48673757) * * * ## My answer: Text-align:center works on elements that are \"inline\" or \"inline-block\". Th",
+      "featured_image": "/img/uploads/2020/11/sologo.png",
+      "tags": [],
+      "file": "/content/posts/stackoverflow-answer-are-there-other-options-besides-text-aligncenter-for-centering-things-in-a-div.md"
+    },
+    {
+      "slug": "stackoverflow-answer-angular-form-validation-with-external-data-binding",
+      "title": "StackOverflow Answer: Angular form validation with external data binding",
+      "date": "2018-02-08T00:00:00.000Z",
+      "excerpt": "## Original question: [Angular form validation with external data binding](http://StackOverflow.com/q/48672788) * * * ## My answer: I have an Angular 4 form, but with the data tracked in an injected service (for reasons outside the scope of",
+      "featured_image": "/img/uploads/2020/11/sologo.png",
+      "tags": [],
+      "file": "/content/posts/stackoverflow-answer-angular-form-validation-with-external-data-binding.md"
+    },
+    {
+      "slug": "recursive-functions",
+      "title": "Fun with recursive functions",
+      "date": "2018-02-03T00:00:00.000Z",
+      "excerpt": "Most repetitive code is written iteratively, with a relatively linear and stable flow to the code. Have a huge list of data? Let's go through it one item at a time. It's linear in that it's very easy to follow it from round A, to round B, t",
+      "featured_image": "/img/uploads/2018/02/art-1455802_1280.jpg",
+      "tags": [
+        "JavaScript"
+      ],
+      "file": "/content/posts/recursive-functions.md"
+    },
+    {
+      "slug": "how-git-works",
+      "title": "How Git Works",
+      "date": "2018-01-07T00:00:00.000Z",
+      "excerpt": "In preparing a training series on git, I previewed 6 different video courses to try and identify the best approach to understanding git. I did this in an effort to spare others from the learning pains that are so common when diving into ver",
+      "featured_image": "/img/uploads/2018/01/Git-Logo-1788C.png",
+      "tags": [
+        "git"
+      ],
+      "file": "/content/posts/how-git-works.md"
+    },
+    {
+      "slug": "css-the-confusing-bits-part-2-z-index",
+      "title": "CSS, The Confusing Bits -- Part 2: Z-Index",
+      "date": "2017-12-09T00:00:00.000Z",
+      "excerpt": "[Part 1 - Series Introduction](https://tmdesigned.com/post/css-the-confusing-bits-part-1-introduction/) Part 2 - Z-Index [Part 3 - Positioning](https://www.tmdesigned.com/css-the-confusing-bits-part-3-positioning/) Part 4 - Height and Width",
+      "featured_image": "/img/uploads/2018/02/stacking_diagram.png",
+      "tags": [
+        "HTML5 / CSS3"
+      ],
+      "file": "/content/posts/css-the-confusing-bits-part-2-z-index.md"
+    },
+    {
+      "slug": "what-i-wish-i-had-known-about-angular",
+      "title": "What I wish I had known about Angular",
+      "date": "2017-11-23T00:00:00.000Z",
+      "excerpt": "Making the jump from vanilla JavaScript to a library like jQuery is _refreshing_. \"You mean I don't have to \\_\\_\\_\\_ anymore ??\" These libraries are really meant to help and smooth over some coding rough edges. Frameworks like Angular are ",
+      "featured_image": "/img/uploads/2017/11/angular-icon-1.png",
+      "tags": [
+        "JavaScript"
+      ],
+      "file": "/content/posts/what-i-wish-i-had-known-about-angular.md"
+    },
+    {
+      "slug": "multiple-word-javascript-searching",
+      "title": "Multiple word JavaScript searching",
+      "date": "2017-11-01T00:00:00.000Z",
+      "excerpt": "The most simple JavaScript search is: haystack.indexOf(needle) . If the result is -1, there's no match, otherwise there is. But this is not very robust. The search string (needle) must be written exactly (order, case, etc.) in the string y",
+      "featured_image": "/img/uploads/2017/10/seach_function.jpg",
+      "tags": [
+        "JavaScript",
+        "PHP"
+      ],
+      "file": "/content/posts/multiple-word-javascript-searching.md"
+    },
+    {
+      "slug": "project-web-scraper",
+      "title": "Developing a PHP based web scraper",
+      "date": "2017-10-20T00:00:00.000Z",
+      "excerpt": "Let's say a local-based online auction service provides no search capability across separate inventories of 30-200 items each. To address this for my own use, and as a practical development exercise while on paternity leave, I created a PHP",
+      "featured_image": "/img/uploads/2017/10/scraper.jpg",
+      "tags": [
+        "JavaScript",
+        "PHP"
+      ],
+      "file": "/content/posts/project-web-scraper.md"
+    },
+    {
+      "slug": "stackoverflow-answer-mouse-up-event-bottleneck-ing-my-animation",
+      "title": "StackOverflow Answer: Mouse Up event bottleneck-ing my animation?",
+      "date": "2017-09-27T00:00:00.000Z",
+      "excerpt": "## Original question: [Mouse Up event bottleneck-ing my animation?](http://StackOverflow.com/q/46449128) * * * ## My answer: I have a modal window gallery coded by hand, and the performance when loading and unloading the modal is very slow ",
+      "featured_image": "/img/uploads/2020/11/sologo.png",
+      "tags": [],
+      "file": "/content/posts/stackoverflow-answer-mouse-up-event-bottleneck-ing-my-animation.md"
+    },
+    {
+      "slug": "css-the-confusing-bits-part-1-introduction",
+      "title": "CSS, The Confusing Bits -- Part 1: Introduction",
+      "date": "2017-09-20T00:00:00.000Z",
+      "excerpt": "I've always considered CSS to be the wild factor of the 4 web design \"quadrangle\" of languages. HTML is straight up structure; the browser just works its way down and the elements simply exist without much ado. JavaScript can be tricky, but",
+      "featured_image": "/img/uploads/2017/09/flex-ex1.jpg",
+      "tags": [
+        "HTML5 / CSS3"
+      ],
+      "file": "/content/posts/css-the-confusing-bits-part-1-introduction.md"
+    },
+    {
+      "slug": "passing-variables-between-javascript-and-php",
+      "title": "Passing variables between JavaScript and PHP",
+      "date": "2017-07-24T00:00:00.000Z",
+      "excerpt": "JavaScript and PHP share many similarities but are fundamentally different. JavaScript code is compiled and executed by the user's browser (at least in the case of websites, although JavaScript can be run on other devices and even by the se",
+      "featured_image": "/img/uploads/2017/07/ajaxcall.jpg",
+      "tags": [
+        "JavaScript",
+        "PHP"
+      ],
+      "file": "/content/posts/passing-variables-between-javascript-and-php.md"
+    },
+    {
+      "slug": "passing-immutable-data-with-encrypted-tokens",
+      "title": "Passing immutable data with encrypted tokens",
+      "date": "2017-07-03T00:00:00.000Z",
+      "excerpt": "_Update: When I first wrote this, I thought I was so clever for coming up with the concept of encrypting JSON data and using it as a token in the URL. Well, it was clever. So clever that other people had already come up with it. It's referr",
+      "featured_image": "/img/uploads/2017/06/token.jpg",
+      "tags": [
+        "JavaScript",
+        "PHP"
+      ],
+      "file": "/content/posts/passing-immutable-data-with-encrypted-tokens.md"
+    },
+    {
+      "slug": "javascript-vs-php-syntax-cheatsheet",
+      "title": "JavaScript vs PHP Syntax Cheatsheet",
+      "date": "2017-06-26T00:00:00.000Z",
+      "excerpt": "## Learning new programming languages There are core concepts that carry over to virtually all programming languages. Loops, functions, and variables are part of (nearly?) every modern language. What's more, many _approaches_ one takes to ",
+      "featured_image": "/img/uploads/2017/06/cheatsheet.jpg",
+      "tags": [
+        "JavaScript",
+        "PHP"
+      ],
+      "file": "/content/posts/javascript-vs-php-syntax-cheatsheet.md"
+    },
+    {
+      "slug": "caching-google-maps-geocoding-with-wordpress",
+      "title": "Caching Google Maps Geocoding with Wordpress",
+      "date": "2017-06-11T00:00:00.000Z",
+      "excerpt": "When plotting multiple pins on an embedded Google Map, each pin's latitude and longitude is used to determine the precise pin placement. These can be looked up ahead of time and hard coded, or found on the fly with a geocoding API. Google c",
+      "featured_image": "/img/uploads/2017/06/geocodingplugin.jpg",
+      "tags": [
+        "JavaScript",
+        "WordPress",
+        "PHP"
+      ],
+      "file": "/content/posts/caching-google-maps-geocoding-with-wordpress.md"
+    },
+    {
+      "slug": "mockup-scroller",
+      "title": "Mockup Scroller",
+      "date": "2017-05-30T00:00:00.000Z",
+      "excerpt": "_Update 9/17/18:_ The demo below will not function as it was built when the frontend of the site was using WordPress which includes jQuery, and the current implementation of the site does not. I could include it for this page, but that seem",
+      "featured_image": "/img/uploads/2020/11/sologo.png",
+      "tags": [
+        "JavaScript",
+        "HTML5 / CSS3",
+        "Design"
+      ],
+      "file": "/content/posts/mockup-scroller.md"
+    },
+    {
+      "slug": "demystifing-and-replicating-jquerys-ready",
+      "title": "Demystifing (and replicating!) jQuery's .ready()",
+      "date": "2017-05-30T00:00:00.000Z",
+      "excerpt": "## The mystical .ready() function jQuery has become so popular that many new developers learn it right alongside JavaScript (sometimes, I suspect, in place of JavaScript). The .ready() function is one of the first lessons taught in many onl",
+      "featured_image": "/img/uploads/2017/05/jqueryReady.jpg",
+      "tags": [
+        "JavaScript"
+      ],
+      "file": "/content/posts/demystifing-and-replicating-jquerys-ready.md"
+    },
+    {
+      "slug": "you-dont-know-js-this-object-prototypes",
+      "title": "You Don't Know JS - This & Object Prototypes",
+      "date": "2017-05-21T00:00:00.000Z",
+      "excerpt": "JavaScript has a reputation for being a novice-friendly language. While a developer of another language, say C#, might study the entire system under the hood, a JavaScript developer might only learn \"the good parts\" he or she needs to \"get ",
+      "featured_image": "/img/uploads/2017/05/YouDontKnowJSObjects.jpg",
+      "tags": [
+        "JavaScript",
+        "Book Review"
+      ],
+      "file": "/content/posts/you-dont-know-js-this-object-prototypes.md"
+    },
+    {
+      "slug": "passing-the-wordpress-theme-checker",
+      "title": "Passing the WordPress Theme Checker",
+      "date": "2017-05-18T00:00:00.000Z",
+      "excerpt": "Every theme that is submitted to the WordPress repository has to pass a [list of standards](https://make.wordpress.org/themes/handbook/review/required/) to be approved. This process ensures both site security and a good user experience. ",
+      "featured_image": "/img/uploads/2017/05/tmdesigned_passed_tests.jpg",
+      "tags": [
+        "WordPress"
+      ],
+      "file": "/content/posts/passing-the-wordpress-theme-checker.md"
+    },
+    {
+      "slug": "actually-understanding-this-in-javascript",
+      "title": "Actually understanding \"this\" in JavaScript",
+      "date": "2017-05-08T00:00:00.000Z",
+      "excerpt": "Many of us have taken a try-and-see approach to using \"this\" in JavaScript. But, there comes a time when a developer says, \"No more guesses, I need to know how that really works.\" I hope I encourage some others to take that leap with \"this",
+      "featured_image": "/img/uploads/2017/05/thiscodeexample.jpg",
+      "tags": [
+        "JavaScript"
+      ],
+      "file": "/content/posts/actually-understanding-this-in-javascript.md"
+    },
+    {
+      "slug": "dynamic-flexbox-gallery",
+      "title": "Dynamic Flexbox Gallery",
+      "date": "2017-05-01T00:00:00.000Z",
+      "excerpt": "Flexbox is great. You can squeeze however many items you want and it will adjust them to fit -- in one direction. Once you start wrapping though (using flex-wrap), you run into a problem. Now that it can move down to a new row, how many col",
+      "featured_image": "/img/uploads/2017/04/flexbox-dynamic.jpg",
+      "tags": [
+        "JavaScript",
+        "HTML5 / CSS3"
+      ],
+      "file": "/content/posts/dynamic-flexbox-gallery.md"
+    },
+    {
+      "slug": "essential-wordpress-plugins-for-every-site",
+      "title": "Essential WordPress Plugins for Every Site",
+      "date": "2017-04-24T00:00:00.000Z",
+      "excerpt": "## Introduction There's a certain mark of pride for WordPress theme developers using as few plugins as possible. This has a little to do with ability (\"I don't _need_ to use them\"), and a lot to do with pride (\"Damn it, Jim, I'm a developer",
+      "featured_image": "/img/uploads/2017/04/plugins.png",
+      "tags": [
+        "WordPress"
+      ],
+      "file": "/content/posts/essential-wordpress-plugins-for-every-site.md"
+    },
+    {
+      "slug": "stackoverflow-answer-if-else-for-when-a-button-is-pressed-javascript",
+      "title": "StackOverflow Answer: If Else for when a button is pressed javascript",
+      "date": "2017-04-18T00:00:00.000Z",
+      "excerpt": "## Original question: [If Else for when a button is pressed javascript](http://StackOverflow.com/q/43479659) * * * ## My answer: ``` if (function one.onclick){ ``` should be ``` function One(){ ```",
+      "featured_image": "/img/uploads/2020/11/sologo.png",
+      "tags": [],
+      "file": "/content/posts/stackoverflow-answer-if-else-for-when-a-button-is-pressed-javascript.md"
+    },
+    {
+      "slug": "you-dont-know-js-scope-and-closures",
+      "title": "You Don't Know JS - Scope and Closures",
+      "date": "2017-04-15T00:00:00.000Z",
+      "excerpt": "Kyle Simpson's _You Don't Know JS_ series attacks JavaScript from a brilliant angle. He doesn't just explain code fragments or directly teach techniques. Rather, he explains _how_ JavaScript is working under the surface so that the user kno",
+      "featured_image": "/img/uploads/2017/04/scopeandclosures.jpg",
+      "tags": [
+        "JavaScript",
+        "Book Review"
+      ],
+      "file": "/content/posts/you-dont-know-js-scope-and-closures.md"
+    },
+    {
+      "slug": "dynamic-opengraph-tags-on-a-single-page",
+      "title": "Dynamic meta tags on a single page",
+      "date": "2017-04-08T00:00:00.000Z",
+      "excerpt": "Setting up good meta tags is important if you expect your visitors to share your content on Facebook and other social media, and if your site is actively encouraging such sharing (i.e. providing share links) then configuring these tags is a",
+      "featured_image": "/img/uploads/2017/04/opengraph.jpg",
+      "tags": [
+        "PHP",
+        "HTML5 / CSS3"
+      ],
+      "file": "/content/posts/dynamic-opengraph-tags-on-a-single-page.md"
+    },
+    {
+      "slug": "building-a-color-naming-tool",
+      "title": "Building a color naming tool",
+      "date": "2017-03-31T00:00:00.000Z",
+      "excerpt": "_**Update:** [Head over to the project page to see the end-result](https://www.tmdesigned.com/color-namer/)_ There are a lot of projects that _sound_ simple, but really have all sorts of nuances once you get down to business. Developing a",
+      "featured_image": "/img/uploads/2017/03/hsl-graphic.jpg",
+      "tags": [
+        "JavaScript"
+      ],
+      "file": "/content/posts/building-a-color-naming-tool.md"
+    },
+    {
+      "slug": "the-elements-of-user-experience",
+      "title": "The Elements of User Experience",
+      "date": "2017-03-22T00:00:00.000Z",
+      "excerpt": "![](/img/uploads/2017/03/elementsofuserexperience-250x300.jpg)Over the past several years I have used many User Experience (UX) tools, but relied on my own instinct and experience to put them together into coherent picture. This book, _The ",
+      "featured_image": "/img/uploads/2017/03/elementsux-e1490553158591.jpg",
+      "tags": [
+        "Design",
+        "Book Review"
+      ],
+      "file": "/content/posts/the-elements-of-user-experience.md"
+    },
+    {
+      "slug": "game-of-life-simulator",
+      "title": "React.js Game of Life simulator",
+      "date": "2016-07-14T00:00:00.000Z",
+      "excerpt": "This app utilizes the React.js library and SASS to deliver a functioning life simulator based on the work of John Conway in 1970. I created this project as part of my personal study of the React JavaScript library developed by Facebook. A ",
+      "featured_image": "/img/uploads/2016/07/gameofife.jpg",
+      "tags": [
+        "JavaScript",
+        "React.js"
+      ],
+      "file": "/content/posts/game-of-life-simulator.md"
+    }
+  ],
+  "pages": [
+    {
+      "slug": "about",
+      "title": "About",
+      "file": "/content/pages/about.md"
+    },
+    {
+      "slug": "contact",
+      "title": "Contact",
+      "file": "/content/pages/contact.md"
+    },
+    {
+      "slug": "home",
+      "title": "Home",
+      "file": "/content/pages/home.md"
+    },
+    {
+      "slug": "resume",
+      "title": "Resume",
+      "file": "/content/pages/resume.md"
+    }
+  ]
+}

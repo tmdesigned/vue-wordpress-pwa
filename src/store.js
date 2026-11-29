@@ -1,8 +1,9 @@
 import { createStore as createVuexStore } from 'vuex'
-import content from '@/content/content.json'
+import catalog from '@/content/card-catalog.json'
 
-// Posts and pages are generated at build time from content/ (see scripts/build-content.js).
-export function createStoreOptions (data = content) {
+// Post and page metadata comes from the card catalog generated at build time
+// (see scripts/build-content.js). Full markdown bodies are fetched by the views.
+export function createStoreOptions (data = catalog) {
   const postsBySlug = {}
   data.posts.forEach((post) => { postsBySlug[post.slug] = post })
   const pagesBySlug = {}
@@ -43,7 +44,7 @@ export function createStoreOptions (data = content) {
   }
 }
 
-export function createStore (data = content) {
+export function createStore (data = catalog) {
   return createVuexStore(createStoreOptions(data))
 }
 
