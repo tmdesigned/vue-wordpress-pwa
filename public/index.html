@@ -28,6 +28,15 @@
     <noscript>
       <strong>We're sorry but tmdesigned doesn't work properly without JavaScript enabled. Please enable it to continue.</strong>
     </noscript>
+    <script>
+      // Restore a deep link redirected here by public/404.html (GitHub Pages has no SPA fallback).
+      (function () {
+        var match = window.location.search.match(/[?&]p=([^&]*)/);
+        if (!match) return;
+        var path = decodeURIComponent(match[1]);
+        window.history.replaceState(null, null, '/' + path);
+      })();
+    </script>
     <div id="app"></div>
     <!-- built files will be auto injected -->
   </body>
