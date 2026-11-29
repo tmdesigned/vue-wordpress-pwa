@@ -184,6 +184,11 @@ iframe, .table-overflow{
   order: -1;
 }
 
+/* Prev reads "< PREV": chevron before the label, at every width */
+.linear-nav-prev .linear-nav-button-inner{
+  flex-direction: row-reverse;
+}
+
 /* Home "Start" button: title and date stacked on the left, arrow to the right, vertically centred */
 .linear-nav-next .linear-nav-button-inner{
   max-width: 14em;
@@ -198,12 +203,34 @@ iframe, .table-overflow{
   min-width: 0;
 }
 
-/* Start title is always shown (phone, tablet, desktop) and has no inset,
-   so it shares its left edge with the date below it. */
+/* Start title has no inset so it shares its left edge with the date.
+   Phone: arrow only (the title is hidden); tablet and up: title and date. */
 .linear-nav-next .start-text .link-text{
-  display: block;
-  opacity: 1;
   padding-left: 0;
+  display: none;
+  @media screen and (min-width: $tablet){
+    display: block;
+    opacity: 1;
+  }
+}
+
+/* Tablet: move the whole Start block (title, date, arrow) to the bottom of the
+   viewport so it does not overlap page content. Desktop keeps its right-side position. */
+@media screen and (min-width: $tablet) and (max-width: $desktopFromLeft){
+  /* Prev and Next sit on the same bottom line so their arrows align on post pages */
+  header.site-header .linear-nav-prev,
+  header.site-header .linear-nav-next{
+    top: auto;
+    bottom: 1em;
+    transform: none;
+  }
+  /* Header rule sets this to block; flex lets the arrow sit beside the text, centred */
+  header.site-header .linear-nav-prev .linear-nav-button-inner,
+  header.site-header .linear-nav-next .linear-nav-button-inner{
+    display: flex;
+    align-items: center;
+  }
+
 }
 
 /* Date sits under the title in the same column, so both share its left edge.
