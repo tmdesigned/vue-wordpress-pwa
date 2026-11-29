@@ -1,13 +1,14 @@
-// Reads markdown from content/ and writes src/content/content.json.
+// Reads markdown from content/, writes the card catalog to src/content/card-catalog.json,
+// and copies non-draft markdown into public/content/ so Vite serves it at /content/...
 // Run automatically before the build (see package.json "prebuild"/"serve").
 const fs = require('fs');
 const path = require('path');
 const matter = require('gray-matter');
-const { marked } = require('marked');
 
 const ROOT = path.join(__dirname, '..');
 const CONTENT_DIR = path.join(ROOT, 'content');
-const OUT_FILE = path.join(ROOT, 'src', 'content', 'content.json');
+const PUBLIC_CONTENT_DIR = path.join(ROOT, 'public', 'content');
+const OUT_FILE = path.join(ROOT, 'src', 'content', 'card-catalog.json');
 
 function readMarkdownDir(dir) {
   const full = path.join(CONTENT_DIR, dir);
@@ -17,8 +18,8 @@ function readMarkdownDir(dir) {
     .filter((f) => f.endsWith('.md'))
     .map((f) => {
       const raw = fs.readFileSync(path.join(full, f), 'utf8');
-      const { data, content } = matter(raw);
-      return { file: f, data, body: content };
+      const { data } = matter(raw);
+      return { file: f, data, raw };
     });
 }
 
@@ -27,8 +28,14 @@ function formatDate(value) {
   return isNaN(d.getTime()) ? '' : d.toISOString();
 }
 
-function toPost({ file, data, body }) {
-  const slug = data.slug || file.replace(/\.md$/, '');
+function slugFor({ file, data }) {
+  return data.slug || file.replace(/\.md$/, '');
+}
+
+// Metadata for one post. `file` is the URL the client fetches the full markdown from.
+function toCard(entry, dir) {
+  const { data } = entry;
+  const slug = slugFor(entry);
   return {
     slug,
     title: data.title || slug,
@@ -36,42 +43,53 @@ function toPost({ file, data, body }) {
     excerpt: data.excerpt || '',
     featured_image: data.image || '',
     tags: data.tags || [],
-    content: marked.parse(body),
-    draft: !!data.draft,
+    file: `/content/${dir}/${entry.file}`,
   };
 }
 
-function toPage({ file, data, body }) {
-  const slug = data.slug || file.replace(/\.md$/, '');
-  return {
-    slug,
-    title: data.title || slug,
-    content: marked.parse(body),
-  };
+function toPage(entry) {
+  const slug = slugFor(entry);
+  return { slug, title: entry.data.title || slug, file: `/content/pages/${entry.file}` };
 }
 
-function buildPosts(entries) {
+function buildCards(entries) {
   return entries
-    .map(toPost)
-    .filter((p) => !p.draft)
+    .filter((e) => !e.data.draft)
+    .map((e) => toCard(e, 'posts'))
     .sort((a, b) => (a.date < b.date ? 1 : -1));
 }
 
 function buildPages(entries) {
-  return entries.map(toPage);
+  return entries.filter((e) => !e.data.draft).map(toPage);
+}
+
+// Copy each published markdown file into public/content/<dir>/ so it ships in dist.
+function copyMarkdown(entries, dir) {
+  const out = path.join(PUBLIC_CONTENT_DIR, dir);
+  fs.mkdirSync(out, { recursive: true });
+  entries
+    .filter((e) => !e.data.draft)
+    .forEach((e) => fs.writeFileSync(path.join(out, e.file), e.raw));
 }
 
 function build() {
-  const posts = buildPosts(readMarkdownDir('posts'));
-  const pages = buildPages(readMarkdownDir('pages'));
+  const postEntries = readMarkdownDir('posts');
+  const pageEntries = readMarkdownDir('pages');
+
+  const cards = buildCards(postEntries);
+  const pages = buildPages(pageEntries);
+
+  fs.rmSync(PUBLIC_CONTENT_DIR, { recursive: true, force: true });
+  copyMarkdown(postEntries, 'posts');
+  copyMarkdown(pageEntries, 'pages');
 
   fs.mkdirSync(path.dirname(OUT_FILE), { recursive: true });
-  fs.writeFileSync(OUT_FILE, JSON.stringify({ posts, pages }, null, 2));
-  console.log(`content: ${posts.length} posts, ${pages.length} pages -> src/content/content.json`);
+  fs.writeFileSync(OUT_FILE, JSON.stringify({ posts: cards, pages }, null, 2));
+  console.log(`card catalog: ${cards.length} posts, ${pages.length} pages -> src/content/card-catalog.json`);
 }
 
 if (require.main === module) {
   build();
 }
 
-module.exports = { formatDate, toPost, toPage, buildPosts, buildPages, readMarkdownDir };
+module.exports = { formatDate, toCard, toPage, buildCards, buildPages, readMarkdownDir };

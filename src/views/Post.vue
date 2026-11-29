@@ -9,17 +9,19 @@
       <div v-if="postData.featured_image" class="post-featured-image">
         <img :src="postData.featured_image" alt="" aria-hidden="true">
       </div>
-      <article v-html="postData.content"></article>
+      <article v-if="!loadError" v-html="body"></article>
+      <div v-else>Unable to load this post.</div>
     </div>
   </div>
 </template>
 
 <script>
-import { computed, onMounted, watch } from 'vue';
+import { computed, onMounted, ref, watch } from 'vue';
 import { useHead } from '@unhead/vue';
 import { useRoute } from 'vue-router';
 import { useStore } from 'vuex';
 import { formatDate } from '@/utils/format-date.js';
+import { renderMarkdown } from '@/utils/markdown.js';
 
 const SITE_URL = 'https://tmdesigned.com';
 const SITE_NAME = 'tmdesigned';
@@ -51,6 +53,25 @@ export default {
     const postNotFound = computed(() => !store.state.posts.hasOwnProperty(route.params.slug));
     const postDate = computed(() => formatDate(postData.value.date));
 
+    // Full markdown is fetched per post; the card catalog only supplies metadata.
+    const body = ref('');
+    const loadError = ref(false);
+    const loadBody = async () => {
+      const file = postData.value.file;
+      body.value = '';
+      loadError.value = false;
+      if (!file) return;
+      try {
+        const res = await fetch(file);
+        if (!res.ok) throw new Error(`HTTP ${res.status}`);
+        body.value = renderMarkdown(await res.text());
+      } catch (err) {
+        loadError.value = true;
+      }
+    };
+    watch(() => route.params.slug, loadBody);
+    onMounted(loadBody);
+
     // Per-post title and social meta. Reactive, so tags update on navigation
     // (unhead replaces entries by id rather than duplicating them).
     useHead({
@@ -74,7 +95,7 @@ export default {
     watch(() => route.fullPath, scrollToTop);
     onMounted(scrollToTop);
 
-    return { postData, postNotFound, postDate };
+    return { postData, postNotFound, postDate, body, loadError };
   }
 }
 </script>
