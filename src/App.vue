@@ -1,5 +1,5 @@
 <template>
-  <div id="app">
+  <div class="app-layout">
 
     <header class="site-header">
         <div class="home-title" v-if=" 'home' == $route.name ">
@@ -55,27 +55,20 @@
 
 import LinearNav from '@/components/LinearNav.vue';
 import LinearNavButton from '@/components/LinearNavButton.vue';
-import VueHead from 'vue-head';
-import Vue from 'vue';
-
-Vue.use( VueHead );
-
-
+import { useHead } from '@unhead/vue';
 
 export default {
   components : {
     LinearNav,
     LinearNavButton
   },
-  head: {
-    title: function () {
-      return {
-        inner: "TMDesigned - Taylor Morgan Designed"
-      }
-    },
-    meta: [
-      { name: 'description', content: 'I\'m passionate about web development. Good web development. Websites that are crisp, clean, and run smoothly under the hood. This takes a diverse skill-set, and I love digging into new techniques and exploring what\'s new. See what I\'ve been digging into recently.', id: 'desc' }
-    ]
+  setup() {
+    useHead({
+      title: 'TMDesigned - Taylor Morgan Designed',
+      meta: [
+        { name: 'description', content: 'I\'m passionate about web development. Good web development. Websites that are crisp, clean, and run smoothly under the hood. This takes a diverse skill-set, and I love digging into new techniques and exploring what\'s new. See what I\'ve been digging into recently.', id: 'desc' }
+      ]
+    });
   }
 }
 
@@ -159,7 +152,7 @@ iframe, .table-overflow{
   }
   
 
-  #app {
+  .app-layout {
     padding-bottom: 6em;
     @media screen and (min-width: $desktop){
       display: flex;
