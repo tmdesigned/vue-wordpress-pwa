@@ -1,6 +1,6 @@
 <template>
   <div class="archive">
-    <h1>Archive of Blog Posts</h1>
+    <h1>Posts</h1>
     <div v-if="loading">LOADING</div>
     <div v-if="!loading" class="post-list-area">
         <div class="pagination-area">

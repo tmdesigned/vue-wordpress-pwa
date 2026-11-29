@@ -22,8 +22,8 @@
             </router-link>
           </li>
           <li>
-            <router-link class="highlight-animation highlight-from-left" to="/archive" v-bind:class="{ 'active-link': 'archive' == $route.name || 'post-home' == $route.name }" title="Archive">
-              <i class="fa fa-fw fa-archive" aria-hidden="true"></i><span class="header-link-text link-text"> Archive</span>
+            <router-link class="highlight-animation highlight-from-left" to="/archive" v-bind:class="{ 'active-link': 'archive' == $route.name || 'post-home' == $route.name }" title="Posts">
+              <i class="fa fa-fw fa-archive" aria-hidden="true"></i><span class="header-link-text link-text"> Posts</span>
             </router-link>
           </li>
           <li>
@@ -182,6 +182,66 @@ iframe, .table-overflow{
 
 .linear-nav-next .link-text{
   order: -1;
+}
+
+/* Prev reads "< PREV": chevron before the label, at every width */
+.linear-nav-prev .linear-nav-button-inner{
+  flex-direction: row-reverse;
+}
+
+/* Home "Start" button: title and date stacked on the left, arrow to the right, vertically centred */
+.linear-nav-next .linear-nav-button-inner{
+  max-width: 14em;
+  align-items: center;
+  gap: 1.5rem;
+}
+
+.linear-nav-next .start-text{
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  min-width: 0;
+}
+
+/* Start title has no inset so it shares its left edge with the date.
+   Phone: arrow only (the title is hidden); tablet and up: title and date. */
+.linear-nav-next .start-text .link-text{
+  padding-left: 0;
+  display: none;
+  @media screen and (min-width: $tablet){
+    display: block;
+    opacity: 1;
+  }
+}
+
+/* Tablet: move the whole Start block (title, date, arrow) to the bottom of the
+   viewport so it does not overlap page content. Desktop keeps its right-side position. */
+@media screen and (min-width: $tablet) and (max-width: $desktopFromLeft){
+  /* Prev and Next sit on the same bottom line so their arrows align on post pages */
+  header.site-header .linear-nav-prev,
+  header.site-header .linear-nav-next{
+    top: auto;
+    bottom: 1em;
+    transform: none;
+  }
+  /* Header rule sets this to block; flex lets the arrow sit beside the text, centred */
+  header.site-header .linear-nav-prev .linear-nav-button-inner,
+  header.site-header .linear-nav-next .linear-nav-button-inner{
+    display: flex;
+    align-items: center;
+  }
+
+}
+
+/* Date sits under the title in the same column, so both share its left edge.
+   Phone: title only; tablet and up: title and date. */
+.linear-nav-next .start-date{
+  font-size: 60%;
+  margin-top: .75rem;
+  display: none;
+  @media screen and (min-width: $tablet){
+    display: block;
+  }
 }
 
   .linear-nav-prev, .linear-nav-next {
@@ -361,6 +421,10 @@ iframe, .table-overflow{
         background-color: rgba(0,0,0,.6);
         opacity: 0;
         transition: opacity .3s;
+        /* No hover on touch screens: titles are always visible at mobile widths */
+        @media screen and (max-width: $desktop - 1px){
+          opacity: 1;
+        }
       }
       &:hover .gallery-title,
       &:focus .gallery-title{
