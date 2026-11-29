@@ -199,6 +199,13 @@ iframe, .table-overflow{
 
 .linear-nav-next .start-date{
   font-size: 60%;
+  margin-top: .75rem;
+  padding-left: 1rem;
+  /* phone: title only; tablet and up: title and date */
+  display: none;
+  @media screen and (min-width: $tablet){
+    display: block;
+  }
 }
 
   .linear-nav-prev, .linear-nav-next {
