@@ -2,56 +2,62 @@
     "name": "tmdesigned",
     "version": "0.1.0",
     "private": true,
+    "engines": {
+        "node": ">=26"
+    },
     "scripts": {
-        "serve": "vue-cli-service serve",
-        "build": "vue-cli-service build",
-        "lint": "vue-cli-service lint",
+        "serve": "node scripts/build-content.js && vite",
+        "build": "vite build",
+        "preview": "vite preview",
+        "lint": "eslint --ext .js,.vue src tests scripts",
         "test": "jest",
         "prebuild": "node scripts/build-content.js",
-        "preserve": "node scripts/build-content.js",
         "prepare": "husky"
     },
     "dependencies": {
+        "@unhead/vue": "^2.1.19",
         "eslint-plugin-vue": "^10.2.0",
         "gray-matter": "^4.0.3",
         "marked": "^4.3.0",
         "prismjs": "^1.30.0",
         "register-service-worker": "^1.7.2",
         "rxjs": "^7.8.2",
-        "vue": "^2.7.16",
-        "vue-head": "^2.2.0",
-        "vue-router": "^3.6.5",
-        "vuex": "^3.6.2"
+        "vue": "^3.5.46",
+        "vue-router": "^4.6.5",
+        "vuex": "^4.1.0"
     },
     "devDependencies": {
         "@babel/eslint-parser": "^7.27.5",
-        "@vue/cli-plugin-babel": "^5.0.8",
-        "@vue/cli-plugin-eslint": "^5.0.8",
-        "@vue/cli-plugin-pwa": "^5.0.8",
-        "@vue/cli-plugin-unit-jest": "^5.0.8",
-        "@vue/cli-service": "^5.0.8",
-        "@vue/test-utils": "^1.3.6",
-        "@vue/vue2-jest": "^27.0.0-alpha.4",
+        "@babel/preset-env": "^7.29.14",
+        "@vitejs/plugin-vue": "^6.0.11",
+        "@vue/test-utils": "^2.6.0",
+        "@vue/vue3-jest": "^29.2.6",
+        "autoprefixer": "^10.7.1",
+        "eslint": "^8.57.1",
         "husky": "^9.1.7",
-        "jest-environment-jsdom": "^27.5.1",
+        "jest-environment-jsdom": "^29.7.0",
         "lint-staged": "^15.5.2",
         "mysql2": "^3.24.6",
         "sass": "^1.89.2",
-        "sass-loader": "^16.0.5",
         "turndown": "^7.2.5",
         "turndown-plugin-gfm": "^1.0.2",
-        "vue-template-compiler": "^2.7.16",
-        "webpack": "^5.99.9"
+        "vite": "^7.3.8",
+        "vite-plugin-pwa": "^2.0.0"
     },
     "lint-staged": {
         "src/**/*.{js,vue}": [
-            "vue-cli-service lint --no-fix"
+            "eslint --no-fix"
         ],
         "tests/**/*.js": [
-            "vue-cli-service lint --no-fix"
+            "eslint --no-fix"
         ],
         "scripts/**/*.js": [
-            "vue-cli-service lint --no-fix"
+            "eslint --no-fix"
         ]
+    },
+    "overrides": {
+        "@vue/component-compiler-utils": {
+            "postcss": "8.5.10"
+        }
     }
 }

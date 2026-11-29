@@ -1,8 +1,5 @@
-import Vue from 'vue'
-import Vuex from 'vuex'
+import { createStore as createVuexStore } from 'vuex'
 import content from '@/content/content.json'
-
-Vue.use(Vuex)
 
 // Posts and pages are generated at build time from content/ (see scripts/build-content.js).
 export function createStoreOptions (data = content) {
@@ -47,7 +44,7 @@ export function createStoreOptions (data = content) {
 }
 
 export function createStore (data = content) {
-  return new Vuex.Store(createStoreOptions(data))
+  return createVuexStore(createStoreOptions(data))
 }
 
 export default createStore()

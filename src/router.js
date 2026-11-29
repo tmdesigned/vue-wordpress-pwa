@@ -1,15 +1,11 @@
-import Vue from 'vue'
-import Router from 'vue-router'
+import { createRouter, createWebHistory } from 'vue-router'
 import Home from './views/Home.vue'
 import Archive from './views/Archive.vue';
 import Post from './views/Post.vue';
 import Page from './views/Page.vue';
 
-Vue.use(Router)
-
-export default new Router({
-  mode: 'history',
-  base: process.env.BASE_URL,
+export default createRouter({
+  history: createWebHistory(import.meta.env.BASE_URL),
   routes: [
     {
       path: '/',
@@ -50,8 +46,8 @@ export default new Router({
       meta: { slug : "resume" }
     },
     {
-      path: '*', 
-      redirect: '/' 
+      path: '/:pathMatch(.*)*',
+      redirect: '/'
     }
   ]
 })

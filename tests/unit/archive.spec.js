@@ -1,13 +1,10 @@
 /**
  * @jest-environment jsdom
  */
-import Vue from 'vue'
-import Vuex from 'vuex'
 import { mount } from '@vue/test-utils'
+import { createStore } from 'vuex'
 import Archive from '@/views/Archive.vue'
 import { createStoreOptions } from '@/store'
-
-Vue.use(Vuex)
 
 // 12 posts with a 5-per-page archive gives 3 pages.
 const posts = Array.from({ length: 12 }, (_, i) => ({
@@ -19,10 +16,12 @@ const posts = Array.from({ length: 12 }, (_, i) => ({
 }))
 
 function mountArchive () {
-  const store = new Vuex.Store(createStoreOptions({ posts, pages: [] }))
+  const store = createStore(createStoreOptions({ posts, pages: [] }))
   return mount(Archive, {
-    store,
-    stubs: ['router-link']
+    global: {
+      plugins: [store],
+      stubs: ['router-link']
+    }
   })
 }
 

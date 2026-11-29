@@ -15,6 +15,10 @@
 </template>
 
 <script>
+import { computed, onMounted, watch } from 'vue';
+import { useHead } from '@unhead/vue';
+import { useRoute } from 'vue-router';
+import { useStore } from 'vuex';
 import { formatDate } from '@/utils/format-date.js';
 
 const SITE_URL = 'https://tmdesigned.com';
@@ -27,6 +31,10 @@ function plainText(value) {
   return String(value || '').replace(/<[^>]*>/g, ' ').replace(/\s+/g, ' ').trim();
 }
 
+function titleFor(post) {
+  return post.title ? `${post.title} | ${SITE_NAME}` : SITE_NAME;
+}
+
 function absoluteUrl(value) {
   if (!value) return DEFAULT_IMAGE;
   if (/^https?:\/\//.test(value)) return value;
@@ -35,49 +43,38 @@ function absoluteUrl(value) {
 
 export default {
   name: 'post',
-  // Per-post title and social meta. vue-head replaces tags by id, so these update
-  // on navigation rather than duplicating.
-  head() {
-    const post = this.postData;
-    const title = post.title ? `${post.title} | ${SITE_NAME}` : SITE_NAME;
-    const description = plainText(post.excerpt) || DEFAULT_DESCRIPTION;
-    const image = absoluteUrl(post.featured_image);
-    const url = `${SITE_URL}/post/${this.$route.params.slug}`;
-    return {
-      title: { inner: title, separator: '', complement: '' },
+  setup() {
+    const store = useStore();
+    const route = useRoute();
+
+    const postData = computed(() => store.getters.postListingBySlug(route.params.slug) || {});
+    const postNotFound = computed(() => !store.state.posts.hasOwnProperty(route.params.slug));
+    const postDate = computed(() => formatDate(postData.value.date));
+
+    // Per-post title and social meta. Reactive, so tags update on navigation
+    // (unhead replaces entries by id rather than duplicating them).
+    useHead({
+      title: () => titleFor(postData.value),
       meta: [
-        { name: 'description', content: description, id: 'desc' },
+        { name: 'description', content: () => plainText(postData.value.excerpt) || DEFAULT_DESCRIPTION, id: 'desc' },
         { property: 'og:type', content: 'article', id: 'og-type' },
         { property: 'og:site_name', content: SITE_NAME, id: 'og-site' },
-        { property: 'og:title', content: title, id: 'og-title' },
-        { property: 'og:description', content: description, id: 'og-desc' },
-        { property: 'og:image', content: image, id: 'og-image' },
-        { property: 'og:url', content: url, id: 'og-url' },
+        { property: 'og:title', content: () => titleFor(postData.value), id: 'og-title' },
+        { property: 'og:description', content: () => plainText(postData.value.excerpt) || DEFAULT_DESCRIPTION, id: 'og-desc' },
+        { property: 'og:image', content: () => absoluteUrl(postData.value.featured_image), id: 'og-image' },
+        { property: 'og:url', content: () => `${SITE_URL}/post/${route.params.slug}`, id: 'og-url' },
         { name: 'twitter:card', content: 'summary_large_image', id: 'tw-card' },
-        { name: 'twitter:title', content: title, id: 'tw-title' },
-        { name: 'twitter:description', content: description, id: 'tw-desc' },
-        { name: 'twitter:image', content: image, id: 'tw-image' }
+        { name: 'twitter:title', content: () => titleFor(postData.value), id: 'tw-title' },
+        { name: 'twitter:description', content: () => plainText(postData.value.excerpt) || DEFAULT_DESCRIPTION, id: 'tw-desc' },
+        { name: 'twitter:image', content: () => absoluteUrl(postData.value.featured_image), id: 'tw-image' }
       ]
-    };
-  },
-  computed: {
-    postData() {
-      return this.$store.getters.postListingBySlug(this.$route.params.slug) || {};
-    },
-    postNotFound() {
-      return !this.$store.state.posts.hasOwnProperty(this.$route.params.slug);
-    },
-    postDate() {
-      return formatDate(this.postData.date);
-    }
-  },
-  watch: {
-    $route() {
-      window.scrollTo({ top: 0, behavior: 'auto' });
-    }
-  },
-  mounted() {
-    window.scrollTo({ top: 0, behavior: 'auto' });
+    });
+
+    const scrollToTop = () => window.scrollTo({ top: 0, behavior: 'auto' });
+    watch(() => route.fullPath, scrollToTop);
+    onMounted(scrollToTop);
+
+    return { postData, postNotFound, postDate };
   }
 }
 </script>
