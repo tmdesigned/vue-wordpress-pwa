@@ -8,6 +8,7 @@ slug: resume
 ## Experience
  
 ### Senior Software Engineer
+
 **Sphinx Defense** · Full-time · Remote
 *Jul 2025 - Present*
  
@@ -17,7 +18,9 @@ slug: resume
 - Served as product owner for one of three major capability teams — translating requirements into defined, well-scoped work, leading sprint ceremonies, managing cross team dependencies, and planning long term development
 - Encouraged a team culture of getting features out the door by resolving ambiguities, prioritizing key elements of the work, and balancing pragmatism with quality
 - Focused on a holistic approach to quality, with meaningful integration tests, clean and readable code, and clear documentation
+
 ### Research Engineer II
+
 **Georgia Tech Research Institute**, Atlanta
 Advanced Concepts Lab, Machine Intelligence and Spectrum Technologies Division
 *June 2024 - Present*
@@ -29,7 +32,9 @@ Advanced Concepts Lab, Machine Intelligence and Spectrum Technologies Division
 - Served as key technical point of contact for sponsors for both key deliverables and ongoing collaboration
 - Supported systems engineering and modeling efforts on projects with software architecture emphasis
 - Developed white papers and proposals for internal research efforts and external funding bids
+
 ### Lead Software Engineer
+
 **Losant IoT, Inc**, Cincinnati
 *April 2020 - May 2024*
  
@@ -38,7 +43,9 @@ Advanced Concepts Lab, Machine Intelligence and Spectrum Technologies Division
 - Delivered reliable full-stack applications with a variety of programming languages (JavaScript, TypeScript, Python, C, C++), frontend frameworks (React, Vue, Turbo), testing tools (React Testing Library, Jest, Pytest, Nightwatch), communication protocols (HTTP, MQTT, gRPC, UDP), database systems (mySQL, MongoDB), and environments (cloud, edge, Docker).
 - Planned software architecture and data flow diagrams, technology stack evaluations, and API designs.
 - Integrated cloud resources (AWS S3, EC2 and Lambda; GCP Storage, Compute, and Cloud Functions) and remote services (Google APIs, Verizon ThingSpace, Twilio) with a focus on reliability and data visibility.
+
 ### Software Engineer
+
 **Losant IoT, Inc**, Cincinnati
 *May 2019 - April 2020*
  
@@ -46,7 +53,9 @@ Advanced Concepts Lab, Machine Intelligence and Spectrum Technologies Division
 - Updated web applications for security and performance with HTML, CSS, ES6 JavaScript, and Node.js.
 - Integrated Losant's cloud services to provide user authentication, device management, database stores, time-series data, workflow logic, and RESTful API services for front-end applications.
 - Interfaced with IoT hardware to configure devices and develop interfaces.
+
 ### Web Developer / Designer II
+
 **London Computer Systems**, Cincinnati
 *November 2017 - May 2019*
  
@@ -60,17 +69,23 @@ Advanced Concepts Lab, Machine Intelligence and Spectrum Technologies Division
 - Built custom WordPress themes using HTML5, CSS/SASS, JavaScript, mySQL, PHP, Webpack, and Docker
 - Created PHP plugins to modularize development tasks and add end-user capabilities
 - Developed integrations with third party libraries, frameworks, and APIs
+
 ### Project and Web Coordinator
+
 **Diocese of Lexington**, Lexington
 *June 2012 - July 2016*
  
 - Developed multiple websites and extended content management systems with custom code
 - Created custom API integrations for both websites and internal applications
+
 ### Project Coordinator
+
 **Saint John's University**, Collegeville
 *April 2011 - May 2012*
  
+
 ### Post-Production Assistant
+
 **JEFFDtv**, Memphis
 *July 2007 - July 2009*
  
