@@ -4,12 +4,15 @@
     <div v-bind:class="{ 'linear-nav-prev': type == 'prev', 'linear-nav-next' : type == 'next' }" v-if="show">
         <router-link class="highlight-animation linear-nav-button-inner" v-bind:class="{ 'highlight-from-left': type == 'prev', 'highlight-from-right' : type == 'next' }" :to="link" v-bind:title="linkText">
             <i class="fa fa-fw" v-bind:class="{ 'fa-chevron-left': type == 'prev', 'fa-chevron-right' : type == 'next' }"></i><span class="link-text arrow-text-left">{{ linkText }}</span>
+            <span v-if="showStartDate" class="sub-info start-date">{{ startDate }}</span>
         </router-link>
     </div>
   </div>
 </template>
 
 <script>
+import { formatDate } from '@/utils/format-date.js';
+
 export default {
   name: 'linear-nav-button',
   props :   {
@@ -17,20 +20,25 @@ export default {
                     default: 'next'
                 }
   },
-  data : function(){
-      return {
-          index : -1,
-      }
-  },
   computed : {
     posts : function(){
       return this.$store.state.posts;
+    },
+    // Derived from the current route on every render, so a direct page load
+    // (where the watchers below may not fire) still knows its position.
+    index : function(){
+      if ( 'post' != this.$route.name || ! this.$route.params.slug ){
+        return -1;
+      }
+      let indexCandidate = this.$store.getters.postIndex( this.$route.params.slug );
+      return indexCandidate === null ? -1 : indexCandidate;
     },
     linkText : function(){
         if( this.type == 'prev' ){
             return 'Prev';
         }else if ( this.type == 'next' && 'home' == this.$route.name ){
-            return 'Start';
+            let newest = this.$store.state.postsByDate[0];
+            return newest ? newest.title : 'Start';
         }else{
             return 'Next';
         }
@@ -60,7 +68,8 @@ export default {
             //Do not show if there are no posts, we're on the last post,
             //or we aren't on a post page or the homepage
             if ( this.$store.state.numberOfPosts < 1 ||
-                this.index == this.$store.state.numberOfPosts - 1 || 
+                this.index == this.$store.state.numberOfPosts - 1 ||
+                ( 'post' == this.$route.name && this.index < 0 ) || 
                 ( 'post' != this.$route.name &&
                 'home' != this.$route.name )
                 ){
@@ -80,29 +89,15 @@ export default {
     },
     show : function(){
         return this.link != null;
-    }
-  },
-  methods: {
-      updateIndex : function(){
-        if ( this.$route.params.hasOwnProperty( 'slug' ) ){
-            let slug = this.$route.params.slug;
-            if( this.posts.hasOwnProperty( slug )){
-                let indexCandidate = this.$store.getters.postIndex( slug );
-                if( indexCandidate !== null ){
-                    this.index = indexCandidate;
-                }
-               
-            }
-        }
-      }
-  },
-  watch : {
-    posts : function(){
-        this.updateIndex();
     },
-    $route () {
-      this.updateIndex();
+    // On the home page the Next button points at the newest post; show its date under the title.
+    showStartDate : function(){
+        return this.type == 'next' && 'home' == this.$route.name && this.$store.state.numberOfPosts > 0;
+    },
+    startDate : function(){
+        return formatDate( this.$store.state.postsByDate[0].date );
     }
-  }
+  },
+
 }
 </script>

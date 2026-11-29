@@ -22,8 +22,8 @@
             </router-link>
           </li>
           <li>
-            <router-link class="highlight-animation highlight-from-left" to="/archive" v-bind:class="{ 'active-link': 'archive' == $route.name || 'post-home' == $route.name }" title="Archive">
-              <i class="fa fa-fw fa-archive" aria-hidden="true"></i><span class="header-link-text link-text"> Archive</span>
+            <router-link class="highlight-animation highlight-from-left" to="/archive" v-bind:class="{ 'active-link': 'archive' == $route.name || 'post-home' == $route.name }" title="Posts">
+              <i class="fa fa-fw fa-archive" aria-hidden="true"></i><span class="header-link-text link-text"> Posts</span>
             </router-link>
           </li>
           <li>
@@ -182,6 +182,19 @@ iframe, .table-overflow{
 
 .linear-nav-next .link-text{
   order: -1;
+}
+
+/* Home "Start" button shows the newest post title and date; keep long titles from running too far */
+.linear-nav-next .linear-nav-button-inner{
+  max-width: 14em;
+  flex-wrap: wrap;
+}
+
+.linear-nav-next .start-date{
+  display: block;
+  width: 100%;
+  font-size: 60%;
+  padding-left: 1.5em;
 }
 
   .linear-nav-prev, .linear-nav-next {
@@ -361,6 +374,10 @@ iframe, .table-overflow{
         background-color: rgba(0,0,0,.6);
         opacity: 0;
         transition: opacity .3s;
+        /* No hover on touch screens: titles are always visible at mobile widths */
+        @media screen and (max-width: $desktop - 1px){
+          opacity: 1;
+        }
       }
       &:hover .gallery-title,
       &:focus .gallery-title{
