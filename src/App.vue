@@ -184,17 +184,21 @@ iframe, .table-overflow{
   order: -1;
 }
 
-/* Home "Start" button shows the newest post title and date; keep long titles from running too far */
+/* Home "Start" button: title and date stacked on the left, arrow to the right, vertically centred */
 .linear-nav-next .linear-nav-button-inner{
   max-width: 14em;
-  flex-wrap: wrap;
+  align-items: center;
+  gap: 1.5rem;
+}
+
+.linear-nav-next .start-text{
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
 }
 
 .linear-nav-next .start-date{
-  display: block;
-  width: 100%;
   font-size: 60%;
-  padding-left: 1.5em;
 }
 
   .linear-nav-prev, .linear-nav-next {
