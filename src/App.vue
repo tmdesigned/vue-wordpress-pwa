@@ -198,6 +198,14 @@ iframe, .table-overflow{
   min-width: 0;
 }
 
+/* Start title is always shown (phone, tablet, desktop) and has no inset,
+   so it shares its left edge with the date below it. */
+.linear-nav-next .start-text .link-text{
+  display: block;
+  opacity: 1;
+  padding-left: 0;
+}
+
 /* Date sits under the title in the same column, so both share its left edge.
    Phone: title only; tablet and up: title and date. */
 .linear-nav-next .start-date{
