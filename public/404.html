@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <title>tmdesigned</title>
+    <script>
+      // GitHub Pages serves this file for any path without a static file (e.g. /post/some-slug).
+      // Encode the requested path into the query string and send the browser to the app root;
+      // public/index.html decodes it and restores the original URL before the router starts.
+      // See https://github.com/rafgraph/spa-github-pages
+      (function () {
+        var base = '/';
+        var path = window.location.pathname;
+        if (path.indexOf(base) === 0) path = path.slice(base.length);
+        var redirect = base + '?p=' + encodeURIComponent(path + window.location.search + window.location.hash);
+        window.location.replace(redirect);
+      })();
+    </script>
+  </head>
+  <body></body>
+</html>
