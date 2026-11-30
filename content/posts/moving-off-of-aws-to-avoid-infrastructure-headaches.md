@@ -10,9 +10,6 @@ excerpt: With the big PHP vulnerability disclosed, I took my site offline and
 image: /img/uploads/pexels-christian-hembert-1081250355-35298173.jpg
 draft: false
 ---
-
-
-
 This site used to run on an AWS EC2 instance with a headless WordPress backend managing the content (WordPress has a decent API). Two things happened this year that made that a problem: Bitnami was removed from the AWS Marketplace, so I couldn't easily upgrade the image I was running, and the big PHP vulnerability was disclosed. I didn't have time to upgrade, and I couldn't leave the old setup running, so I took the site offline for a bit while I moved to a new infrastructure.
 
 ## Moving off of AWS
@@ -45,7 +42,7 @@ For content, I now use markdown files in a git repo as the source, with Decap as
 
 * A build step is required, so every content change results in a git commit.
 * Logic and content are in the same repo. I could split them into two repos, but that's a laborious setup with GitHub pages. This blending of purposes feels wrong and it's not hard to think of reasons why.
-* The content path is an awkward mix of approaches. Markdown is the source, it gets brought into a JSON file at build time, and then it's read into a Vuex store on demand.
+* The content path is an awkward mix of approaches. Markdown is the source, it gets brought into a JSON index file at build time, and then the markdown are read into a Vuex store on demand.
 
 ## Summary
 
