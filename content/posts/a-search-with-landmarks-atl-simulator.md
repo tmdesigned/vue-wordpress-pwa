@@ -147,6 +147,6 @@ The simulator uses a Mercator projection, and it does not do anything fancy with
 
 After you choose landmarks, you need to allow the simulator a little bit of time to pre-calculate their distances to every other node. _Then_ you can calculate the route between two airports. Once you have calculated the route, you can either let it play through at different speeds, or step through it.
 
-[Access the simulator here](https://tmdesigned.com/wp/demos/landmarks) (use a desktop/laptop, not a phone)
+[Access the simulator here](https://tmdesigned.com/demos/landmarks/) (use a desktop/laptop, not a phone)
 
 Perhaps the best way to develop an intuition on landmarks is to step slowly through a few landmark calculations, looking closely at the triangles overlaid on the map.
