@@ -31,7 +31,7 @@ export default defineConfig({
         // App shell only (as Vue CLI precached); post images are fetched at runtime.
         globPatterns: ['**/*.{js,css,html,ico,png,svg}'],
         // Never precache the CMS admin or source maps; the admin must always load fresh.
-        globIgnores: ['**/admin/**', '**/*.map', '**/manifest.json', 'img/uploads/**'],
+        globIgnores: ['**/admin/**', '**/*.map', '**/manifest.json', 'img/uploads/**', 'demos/**'],
         // Take control of open pages as soon as a new worker activates, so tabs stop
         // serving the previous deploy's cached app shell.
         skipWaiting: true,

@@ -17,4 +17,4 @@ In this implementation, users can add or remove rows and columns, click each squ
 
 The sourcecode for this project can be found on my GitHub repository at [https://github.com/tmdesigned/Conway-s-Game-of-Life](https://github.com/tmdesigned/Conway-s-Game-of-Life)
 
-A functioning demo of this project can be found [here](https://tmdesigned.com/wp/examples/game_of_life/).
+A functioning demo of this project can be found [here](https://tmdesigned.com/demos/game_of_life/).
