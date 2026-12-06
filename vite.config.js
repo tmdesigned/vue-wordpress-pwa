@@ -37,7 +37,20 @@ export default defineConfig({
         skipWaiting: true,
         clientsClaim: true,
         navigateFallback: '/index.html',
-        navigateFallbackDenylist: [/^\/admin/]
+        navigateFallbackDenylist: [/^\/admin/],
+        // Post markdown is fetched at runtime by Post.vue. Cache each file as it is
+        // loaded so previously read posts work offline, capped to the most recent 100.
+        runtimeCaching: [
+          {
+            urlPattern: /\/content\/posts\/.+\.md$/,
+            handler: 'CacheFirst',
+            options: {
+              cacheName: 'post-markdown',
+              expiration: { maxEntries: 100 },
+              cacheableResponse: { statuses: [200] }
+            }
+          }
+        ]
       }
     })
   ],
