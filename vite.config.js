@@ -44,9 +44,12 @@ export default defineConfig({
         runtimeCaching: [
           {
             urlPattern: /\/content\/posts\/.+\.md$/,
-            handler: 'CacheFirst',
+            // NetworkFirst refreshes the stored copy from every successful online
+            // response and falls back to it only when offline.
+            handler: 'NetworkFirst',
             options: {
               cacheName: 'post-markdown',
+              networkTimeoutSeconds: 3,
               expiration: { maxEntries: 100 },
               cacheableResponse: { statuses: [200] }
             }
