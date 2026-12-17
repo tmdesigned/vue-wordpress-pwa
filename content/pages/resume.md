@@ -67,14 +67,11 @@ device management, time-series data, workflows, and REST APIs.
 - Created PHP plugins to modularize development tasks and add end-user capabilities
 - Developed integrations with third party libraries, frameworks, and APIs
 
-### Project and Web Coordinator
-**Diocese of Lexington** *Jun 2012 - Jul 2016*
- 
-### Project Coordinator
-**Saint John's University** *April 2011 - May 2012*
- 
-### Post-Production Assistant
-**JEFFDtv** *July 2007 - July 2009*
+### Previous Work
+
+- **Project and Web Coordinator, Diocese of Lexington** *Jun 2012 - Jul 2016*
+- **Project Coordinator, Saint John's University** *April 2011 - May 2012*
+- **Post-Production Assistant, JEFFDtv** *July 2007 - July 2009*
  
 ---
  
